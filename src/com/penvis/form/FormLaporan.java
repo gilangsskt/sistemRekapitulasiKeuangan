@@ -84,7 +84,7 @@ public class FormLaporan extends javax.swing.JPanel {
                 .addComponent(cdg, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(costumButton2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(298, Short.MAX_VALUE))
+                .addContainerGap(185, Short.MAX_VALUE))
         );
 
         panelcostum2.setBackground(new Color(123,146,10));
@@ -102,7 +102,7 @@ public class FormLaporan extends javax.swing.JPanel {
             .addGroup(panelcostum2Layout.createSequentialGroup()
                 .addGap(24, 24, 24)
                 .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(884, Short.MAX_VALUE))
+                .addContainerGap(851, Short.MAX_VALUE))
         );
         panelcostum2Layout.setVerticalGroup(
             panelcostum2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
