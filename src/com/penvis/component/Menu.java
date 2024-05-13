@@ -40,18 +40,18 @@ public class Menu extends JPanel {
     }
     
     private void init(){
-        listMenu1.addItem(new Model_Menu("20", "Dashboard", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("dashboard", "Dashboard", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("pendapatan", "Pendapatan", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("3", "Pengeluaran", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("4", "Kas", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("5", "Utang", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("6", "Piutang", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("7", "Laporan", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("pengeluaran", "Pengeluaran", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("kas", "Kas", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("utang", "Utang", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("piutang", "Piutang", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("laporan", "Laporan", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
-        listMenu1.addItem(new Model_Menu("8", "Logout", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("logout", "Logout", Model_Menu.MenuType.MENU));
         
 
     }
