@@ -40,8 +40,8 @@ public class Menu extends JPanel {
     }
     
     private void init(){
-        listMenu1.addItem(new Model_Menu("1", "Dashboard", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("2", "Pendapatan", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("20", "Dashboard", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("pendapatan", "Pendapatan", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("3", "Pengeluaran", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("4", "Kas", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("5", "Utang", Model_Menu.MenuType.MENU));
