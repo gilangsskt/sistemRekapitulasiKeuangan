@@ -46,12 +46,12 @@ public class Menu extends JPanel {
         listMenu1.addItem(new Model_Menu("4", "Kas", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("5", "Utang", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("6", "Piutang", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("7", "Neraca", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("", " ", Model_Menu.MenuType.EMPTY));
-        listMenu1.addItem(new Model_Menu("", "Report", Model_Menu.MenuType.TITLE));
+        listMenu1.addItem(new Model_Menu("7", "Laporan", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
-        listMenu1.addItem(new Model_Menu("8", "Laporan", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("10", "Logout", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("8", "Logout", Model_Menu.MenuType.MENU));
         
 
     }

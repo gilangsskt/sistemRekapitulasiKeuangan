@@ -41,7 +41,7 @@ public class Main extends javax.swing.JFrame {
                     setForm(new FormUtang());
                 }else if(index == 5){
                     setForm(new FormPiutang());
-                }else if(index == 10){
+                }else if(index == 6){
                     setForm(new FormLaporan());
                 }else if(index == 11){
 //                    setForm(new Form_1());
