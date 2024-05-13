@@ -60,11 +60,11 @@ public class MyTextField extends JTextField {
         paintIcon(g);
         //  paint border
         if (isFocusOwner()) {
-            g.setColor(new Color(174,206,14));
+            g.setColor(new Color(255,255,255));
             g.drawRect(0, 0, getWidth() - 1, getHeight() - 1);
             g.drawRect(1, 1, getWidth() - 3, getHeight() - 3);
         } else {
-            g.setColor(new Color(207, 207, 207));
+            g.setColor(new Color(255, 255, 255));
             g.drawRect(0, 0, getWidth() - 1, getHeight() - 1);
             g.drawRect(1, 1, getWidth() - 3, getHeight() - 3);
         }

@@ -78,22 +78,20 @@ public class Card extends javax.swing.JPanel {
         lbValues = new javax.swing.JLabel();
         lbDescription = new javax.swing.JLabel();
 
-        setBackground(new java.awt.Color(0, 0, 0));
+        setBackground(new java.awt.Color(255, 255, 255));
 
         lbIcon.setBackground(new java.awt.Color(255, 255, 255));
-        lbIcon.setForeground(new java.awt.Color(255, 255, 255));
         lbIcon.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/penvis/icon/stock.png"))); // NOI18N
+        lbIcon.setPreferredSize(new java.awt.Dimension(72, 72));
 
-        lbTitle.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
-        lbTitle.setForeground(new java.awt.Color(255, 255, 255));
+        lbTitle.setBackground(new java.awt.Color(57, 88, 134));
+        lbTitle.setFont(new java.awt.Font("SansSerif", 1, 16)); // NOI18N
         lbTitle.setText("Title");
 
-        lbValues.setFont(new java.awt.Font("SansSerif", 1, 18)); // NOI18N
-        lbValues.setForeground(new java.awt.Color(255, 255, 255));
+        lbValues.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
         lbValues.setText("Values");
 
         lbDescription.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
-        lbDescription.setForeground(new java.awt.Color(255, 255, 255));
         lbDescription.setText("Description");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
@@ -106,21 +104,21 @@ public class Card extends javax.swing.JPanel {
                     .addComponent(lbDescription)
                     .addComponent(lbValues)
                     .addComponent(lbTitle)
-                    .addComponent(lbIcon))
-                .addContainerGap(303, Short.MAX_VALUE))
+                    .addComponent(lbIcon, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(194, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(26, 26, 26)
-                .addComponent(lbIcon)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGap(19, 19, 19)
+                .addComponent(lbIcon, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 0, 0)
                 .addComponent(lbTitle)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(lbValues)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(lbDescription)
-                .addContainerGap(41, Short.MAX_VALUE))
+                .addContainerGap(25, Short.MAX_VALUE))
         );
     }// </editor-fold>//GEN-END:initComponents
     

@@ -59,6 +59,7 @@ public class MenuItem extends javax.swing.JPanel {
         lbIcon.setBackground(new java.awt.Color(255, 255, 255));
         lbIcon.setForeground(new java.awt.Color(255, 255, 255));
 
+        lbName.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
         lbName.setForeground(new java.awt.Color(255, 255, 255));
         lbName.setText("Menu Name");
 
@@ -90,7 +91,8 @@ public class MenuItem extends javax.swing.JPanel {
             }else{
                 g2.setColor(new Color(255,255,255,20));
             }
-            g2.fillRoundRect(10, 0, getWidth()-20, getHeight(), 5, 5);
+            g2.fillRoundRect(10, 0, getWidth()-30, getHeight(), 10, 10);
+            
             
             
         }
