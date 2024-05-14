@@ -42,95 +42,372 @@ public class FormLaporan extends javax.swing.JPanel {
     private void initComponents() {
 
         panelcostum1 = new com.penvis.swing.panelcostum();
-        costumButton2 = new com.penvis.component.CostumButton();
-        cdg = new javax.swing.JComboBox<>();
-        panelcostum2 = new com.penvis.swing.panelcostum();
+        panelcostum3 = new com.penvis.swing.panelcostum();
         jLabel1 = new javax.swing.JLabel();
+        bt_kas = new com.penvis.component.CostumButton();
+        panelcostum6 = new com.penvis.swing.panelcostum();
+        jLabel4 = new javax.swing.JLabel();
+        bt_lappendapatan = new com.penvis.component.CostumButton();
+        panelcostum8 = new com.penvis.swing.panelcostum();
+        jLabel6 = new javax.swing.JLabel();
+        bt_pengeluaran = new com.penvis.component.CostumButton();
+        panelcostum9 = new com.penvis.swing.panelcostum();
+        jLabel7 = new javax.swing.JLabel();
+        bt_utang = new com.penvis.component.CostumButton();
+        panelcostum11 = new com.penvis.swing.panelcostum();
+        jLabel9 = new javax.swing.JLabel();
+        bt_admin = new com.penvis.component.CostumButton();
+        panelcostum10 = new com.penvis.swing.panelcostum();
+        jLabel8 = new javax.swing.JLabel();
+        bt_piutang = new com.penvis.component.CostumButton();
+        jLabel10 = new javax.swing.JLabel();
+
+        setOpaque(false);
 
         panelcostum1.setBackground(new java.awt.Color(255, 255, 255));
         panelcostum1.setRoundBottomLeft(20);
         panelcostum1.setRoundBottomRight(20);
+        panelcostum1.setRoundTopLeft(20);
+        panelcostum1.setRoundTopRight(20);
 
-        costumButton2.setBackground(new java.awt.Color(123, 146, 10));
-        costumButton2.setForeground(new java.awt.Color(255, 255, 255));
-        costumButton2.setText("Cetak");
-        costumButton2.setDoubleBuffered(true);
-        costumButton2.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
-        costumButton2.addActionListener(new java.awt.event.ActionListener() {
+        panelcostum3.setBackground(new java.awt.Color(247, 247, 247));
+        panelcostum3.setRoundBottomLeft(15);
+        panelcostum3.setRoundBottomRight(15);
+        panelcostum3.setRoundTopLeft(15);
+        panelcostum3.setRoundTopRight(15);
+
+        jLabel1.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
+        jLabel1.setText("Laporan Kas");
+
+        bt_kas.setBackground(new java.awt.Color(57, 88, 134));
+        bt_kas.setForeground(new java.awt.Color(255, 255, 255));
+        bt_kas.setText("Cetak");
+        bt_kas.setDoubleBuffered(true);
+        bt_kas.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        bt_kas.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                costumButton2ActionPerformed(evt);
+                bt_kasActionPerformed(evt);
             }
         });
 
-        cdg.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pilih Laporan", "Laporan Pendapatan", "Laporan Pengeluaran", "Laporan Kas", "Laporan Utang", "Laporan Piutang", "Laporan Anggota" }));
+        javax.swing.GroupLayout panelcostum3Layout = new javax.swing.GroupLayout(panelcostum3);
+        panelcostum3.setLayout(panelcostum3Layout);
+        panelcostum3Layout.setHorizontalGroup(
+            panelcostum3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum3Layout.createSequentialGroup()
+                .addGap(56, 56, 56)
+                .addGroup(panelcostum3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel1)
+                    .addComponent(bt_kas, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        panelcostum3Layout.setVerticalGroup(
+            panelcostum3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum3Layout.createSequentialGroup()
+                .addContainerGap(25, Short.MAX_VALUE)
+                .addComponent(jLabel1)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(bt_kas, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        panelcostum6.setBackground(new java.awt.Color(247, 247, 247));
+        panelcostum6.setRoundBottomLeft(15);
+        panelcostum6.setRoundBottomRight(15);
+        panelcostum6.setRoundTopLeft(15);
+        panelcostum6.setRoundTopRight(15);
+
+        jLabel4.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
+        jLabel4.setText("Laporan Pendapatan");
+
+        bt_lappendapatan.setBackground(new java.awt.Color(57, 88, 134));
+        bt_lappendapatan.setForeground(new java.awt.Color(255, 255, 255));
+        bt_lappendapatan.setText("Cetak");
+        bt_lappendapatan.setDoubleBuffered(true);
+        bt_lappendapatan.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        bt_lappendapatan.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                bt_lappendapatanActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout panelcostum6Layout = new javax.swing.GroupLayout(panelcostum6);
+        panelcostum6.setLayout(panelcostum6Layout);
+        panelcostum6Layout.setHorizontalGroup(
+            panelcostum6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum6Layout.createSequentialGroup()
+                .addGap(56, 56, 56)
+                .addComponent(bt_lappendapatan, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(65, 65, 65))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelcostum6Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel4)
+                .addGap(30, 30, 30))
+        );
+        panelcostum6Layout.setVerticalGroup(
+            panelcostum6Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum6Layout.createSequentialGroup()
+                .addContainerGap(25, Short.MAX_VALUE)
+                .addComponent(jLabel4)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(bt_lappendapatan, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        panelcostum8.setBackground(new java.awt.Color(247, 247, 247));
+        panelcostum8.setRoundBottomLeft(15);
+        panelcostum8.setRoundBottomRight(15);
+        panelcostum8.setRoundTopLeft(15);
+        panelcostum8.setRoundTopRight(15);
+
+        jLabel6.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
+        jLabel6.setText("Laporan Pengeluaran");
+
+        bt_pengeluaran.setBackground(new java.awt.Color(57, 88, 134));
+        bt_pengeluaran.setForeground(new java.awt.Color(255, 255, 255));
+        bt_pengeluaran.setText("Cetak");
+        bt_pengeluaran.setDoubleBuffered(true);
+        bt_pengeluaran.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        bt_pengeluaran.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                bt_pengeluaranActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout panelcostum8Layout = new javax.swing.GroupLayout(panelcostum8);
+        panelcostum8.setLayout(panelcostum8Layout);
+        panelcostum8Layout.setHorizontalGroup(
+            panelcostum8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum8Layout.createSequentialGroup()
+                .addGroup(panelcostum8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelcostum8Layout.createSequentialGroup()
+                        .addGap(24, 24, 24)
+                        .addComponent(jLabel6))
+                    .addGroup(panelcostum8Layout.createSequentialGroup()
+                        .addGap(56, 56, 56)
+                        .addComponent(bt_pengeluaran, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(32, 32, 32))
+        );
+        panelcostum8Layout.setVerticalGroup(
+            panelcostum8Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum8Layout.createSequentialGroup()
+                .addContainerGap(25, Short.MAX_VALUE)
+                .addComponent(jLabel6)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(bt_pengeluaran, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        panelcostum9.setBackground(new java.awt.Color(247, 247, 247));
+        panelcostum9.setRoundBottomLeft(15);
+        panelcostum9.setRoundBottomRight(15);
+        panelcostum9.setRoundTopLeft(15);
+        panelcostum9.setRoundTopRight(15);
+
+        jLabel7.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
+        jLabel7.setText("Laporan Utang");
+
+        bt_utang.setBackground(new java.awt.Color(57, 88, 134));
+        bt_utang.setForeground(new java.awt.Color(255, 255, 255));
+        bt_utang.setText("Cetak");
+        bt_utang.setDoubleBuffered(true);
+        bt_utang.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        bt_utang.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                bt_utangActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout panelcostum9Layout = new javax.swing.GroupLayout(panelcostum9);
+        panelcostum9.setLayout(panelcostum9Layout);
+        panelcostum9Layout.setHorizontalGroup(
+            panelcostum9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum9Layout.createSequentialGroup()
+                .addGap(44, 44, 44)
+                .addGroup(panelcostum9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(jLabel7)
+                    .addComponent(bt_utang, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(41, 41, 41))
+        );
+        panelcostum9Layout.setVerticalGroup(
+            panelcostum9Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum9Layout.createSequentialGroup()
+                .addContainerGap(25, Short.MAX_VALUE)
+                .addComponent(jLabel7)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(bt_utang, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        panelcostum11.setBackground(new java.awt.Color(247, 247, 247));
+        panelcostum11.setRoundBottomLeft(15);
+        panelcostum11.setRoundBottomRight(15);
+        panelcostum11.setRoundTopLeft(15);
+        panelcostum11.setRoundTopRight(15);
+
+        jLabel9.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
+        jLabel9.setText("Laporan Admin");
+
+        bt_admin.setBackground(new java.awt.Color(57, 88, 134));
+        bt_admin.setForeground(new java.awt.Color(255, 255, 255));
+        bt_admin.setText("Cetak");
+        bt_admin.setDoubleBuffered(true);
+        bt_admin.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        bt_admin.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                bt_adminActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout panelcostum11Layout = new javax.swing.GroupLayout(panelcostum11);
+        panelcostum11.setLayout(panelcostum11Layout);
+        panelcostum11Layout.setHorizontalGroup(
+            panelcostum11Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum11Layout.createSequentialGroup()
+                .addGroup(panelcostum11Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelcostum11Layout.createSequentialGroup()
+                        .addGap(56, 56, 56)
+                        .addComponent(bt_admin, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelcostum11Layout.createSequentialGroup()
+                        .addGap(48, 48, 48)
+                        .addComponent(jLabel9)))
+                .addGap(57, 57, 57))
+        );
+        panelcostum11Layout.setVerticalGroup(
+            panelcostum11Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum11Layout.createSequentialGroup()
+                .addContainerGap(25, Short.MAX_VALUE)
+                .addComponent(jLabel9)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(bt_admin, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        panelcostum10.setBackground(new java.awt.Color(247, 247, 247));
+        panelcostum10.setRoundBottomLeft(15);
+        panelcostum10.setRoundBottomRight(15);
+        panelcostum10.setRoundTopLeft(15);
+        panelcostum10.setRoundTopRight(15);
+
+        jLabel8.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
+        jLabel8.setText("Laporan Piutang");
+
+        bt_piutang.setBackground(new java.awt.Color(57, 88, 134));
+        bt_piutang.setForeground(new java.awt.Color(255, 255, 255));
+        bt_piutang.setText("Cetak");
+        bt_piutang.setDoubleBuffered(true);
+        bt_piutang.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        bt_piutang.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                bt_piutangActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout panelcostum10Layout = new javax.swing.GroupLayout(panelcostum10);
+        panelcostum10.setLayout(panelcostum10Layout);
+        panelcostum10Layout.setHorizontalGroup(
+            panelcostum10Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum10Layout.createSequentialGroup()
+                .addGroup(panelcostum10Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelcostum10Layout.createSequentialGroup()
+                        .addGap(56, 56, 56)
+                        .addComponent(bt_piutang, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelcostum10Layout.createSequentialGroup()
+                        .addGap(41, 41, 41)
+                        .addComponent(jLabel8)))
+                .addContainerGap())
+        );
+        panelcostum10Layout.setVerticalGroup(
+            panelcostum10Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelcostum10Layout.createSequentialGroup()
+                .addContainerGap(25, Short.MAX_VALUE)
+                .addComponent(jLabel8)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(bt_piutang, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
 
         javax.swing.GroupLayout panelcostum1Layout = new javax.swing.GroupLayout(panelcostum1);
         panelcostum1.setLayout(panelcostum1Layout);
         panelcostum1Layout.setHorizontalGroup(
             panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelcostum1Layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(cdg, javax.swing.GroupLayout.PREFERRED_SIZE, 320, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(panelcostum1Layout.createSequentialGroup()
-                        .addGap(108, 108, 108)
-                        .addComponent(costumButton2, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(334, 334, 334))
+            .addGroup(panelcostum1Layout.createSequentialGroup()
+                .addGap(64, 64, 64)
+                .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                    .addComponent(panelcostum6, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(panelcostum8, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(panelcostum3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                    .addComponent(panelcostum11, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(panelcostum10, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(panelcostum9, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap(408, Short.MAX_VALUE))
         );
         panelcostum1Layout.setVerticalGroup(
             panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(panelcostum1Layout.createSequentialGroup()
-                .addGap(150, 150, 150)
-                .addComponent(cdg, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(costumButton2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(185, Short.MAX_VALUE))
+                .addGap(30, 30, 30)
+                .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelcostum1Layout.createSequentialGroup()
+                        .addComponent(panelcostum9, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(panelcostum10, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(panelcostum11, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelcostum1Layout.createSequentialGroup()
+                        .addComponent(panelcostum6, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(panelcostum8, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(panelcostum3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(33, Short.MAX_VALUE))
         );
 
-        panelcostum2.setBackground(new Color(123,146,10));
-        panelcostum2.setRoundTopLeft(20);
-        panelcostum2.setRoundTopRight(20);
-
-        jLabel1.setFont(new java.awt.Font("SansSerif", 0, 18)); // NOI18N
-        jLabel1.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel1.setText("Form Cetak");
-
-        javax.swing.GroupLayout panelcostum2Layout = new javax.swing.GroupLayout(panelcostum2);
-        panelcostum2.setLayout(panelcostum2Layout);
-        panelcostum2Layout.setHorizontalGroup(
-            panelcostum2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(panelcostum2Layout.createSequentialGroup()
-                .addGap(24, 24, 24)
-                .addComponent(jLabel1, javax.swing.GroupLayout.PREFERRED_SIZE, 190, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(851, Short.MAX_VALUE))
-        );
-        panelcostum2Layout.setVerticalGroup(
-            panelcostum2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(panelcostum2Layout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, 32, Short.MAX_VALUE)
-                .addContainerGap())
-        );
+        jLabel10.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
+        jLabel10.setText("Form Cetak Laporan");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(panelcostum1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-            .addComponent(panelcostum2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(panelcostum1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel10))
+                .addContainerGap(55, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addComponent(panelcostum2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, 0)
-                .addComponent(panelcostum1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap(21, Short.MAX_VALUE)
+                .addComponent(jLabel10)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(panelcostum1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(40, Short.MAX_VALUE))
         );
     }// </editor-fold>//GEN-END:initComponents
 
-    private void costumButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton2ActionPerformed
+    private void bt_kasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_kasActionPerformed
         // TODO add your handling code here:
-         if (cdg.getSelectedItem().equals("Laporan Pendapatan")) {
+         
+            try {
+                String namaFile = "src/com/penvis/laporan/report3.jasper";
+                HashMap parameter = new HashMap();
+                File report_file = new File(namaFile);
+                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
+                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
+                JasperViewer.viewReport(jasperPrint, false);
+                JasperViewer.setDefaultLookAndFeelDecorated(true);
+            }catch (Exception e) {
+                JOptionPane.showMessageDialog(null, e.getMessage());
+            }
+        
+    }//GEN-LAST:event_bt_kasActionPerformed
+
+    private void bt_lappendapatanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_lappendapatanActionPerformed
+        // TODO add your handling code here:
             try {
                 String namaFile = "src/com/penvis/laporan/report1.jasper";
                 HashMap parameter = new HashMap();
@@ -139,12 +416,14 @@ public class FormLaporan extends javax.swing.JPanel {
                 JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
                 JasperViewer.viewReport(jasperPrint, false);
                 JasperViewer.setDefaultLookAndFeelDecorated(true);
-            } catch (Exception e) {
+            }catch (Exception e) {
                 JOptionPane.showMessageDialog(null, e.getMessage());
             }
+    }//GEN-LAST:event_bt_lappendapatanActionPerformed
 
-        }else if (cdg.getSelectedItem().equals("Laporan Pengeluaran")) {
-            try {
+    private void bt_pengeluaranActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_pengeluaranActionPerformed
+        // TODO add your handling code here:
+            try{
                 String namaFile = "src/com/penvis/laporan/report2.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
@@ -155,19 +434,10 @@ public class FormLaporan extends javax.swing.JPanel {
             } catch (Exception e) {
                 JOptionPane.showMessageDialog(null, e.getMessage());
             }
-        }else if (cdg.getSelectedItem().equals("Laporan Kas")) {
-            try {
-                String namaFile = "src/com/penvis/laporan/report3.jasper";
-                HashMap parameter = new HashMap();
-                File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
-                JasperViewer.viewReport(jasperPrint, false);
-                JasperViewer.setDefaultLookAndFeelDecorated(true);
-            } catch (Exception e) {
-                JOptionPane.showMessageDialog(null, e.getMessage());
-            }
-        }else if (cdg.getSelectedItem().equals("Laporan Utang")) {
+    }//GEN-LAST:event_bt_pengeluaranActionPerformed
+
+    private void bt_utangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_utangActionPerformed
+        // TODO add your handling code here:
             try {
                 String namaFile = "src/com/penvis/laporan/report4.jasper";
                 HashMap parameter = new HashMap();
@@ -179,8 +449,11 @@ public class FormLaporan extends javax.swing.JPanel {
             } catch (Exception e) {
                 JOptionPane.showMessageDialog(null, e.getMessage());
             }
-        }else if (cdg.getSelectedItem().equals("Laporan Piutang")) {
-            try {
+    }//GEN-LAST:event_bt_utangActionPerformed
+
+    private void bt_piutangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_piutangActionPerformed
+        // TODO add your handling code here:
+        try {
                 String namaFile = "src/com/penvis/laporan/report5.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
@@ -191,7 +464,10 @@ public class FormLaporan extends javax.swing.JPanel {
             } catch (Exception e) {
                 JOptionPane.showMessageDialog(null, e.getMessage());
             }
-        }else if (cdg.getSelectedItem().equals("Laporan Anggota")) {
+    }//GEN-LAST:event_bt_piutangActionPerformed
+
+    private void bt_adminActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_adminActionPerformed
+        // TODO add your handling code here:
             try {
                 String namaFile = "src/com/penvis/laporan/report6.jasper";
                 HashMap parameter = new HashMap();
@@ -203,16 +479,38 @@ public class FormLaporan extends javax.swing.JPanel {
             } catch (Exception e) {
                 JOptionPane.showMessageDialog(null, e.getMessage());
             }
-        }
-        
-    }//GEN-LAST:event_costumButton2ActionPerformed
+    }//GEN-LAST:event_bt_adminActionPerformed
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JComboBox<String> cdg;
-    private com.penvis.component.CostumButton costumButton2;
+    private com.penvis.component.CostumButton bt_admin;
+    private com.penvis.component.CostumButton bt_kas;
+    private com.penvis.component.CostumButton bt_lappendapatan;
+    private com.penvis.component.CostumButton bt_pengeluaran;
+    private com.penvis.component.CostumButton bt_piutang;
+    private com.penvis.component.CostumButton bt_utang;
+    private com.penvis.component.CostumButton costumButton3;
+    private com.penvis.component.CostumButton costumButton4;
+    private com.penvis.component.CostumButton costumButton6;
     private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
     private com.penvis.swing.panelcostum panelcostum1;
-    private com.penvis.swing.panelcostum panelcostum2;
+    private com.penvis.swing.panelcostum panelcostum10;
+    private com.penvis.swing.panelcostum panelcostum11;
+    private com.penvis.swing.panelcostum panelcostum3;
+    private com.penvis.swing.panelcostum panelcostum4;
+    private com.penvis.swing.panelcostum panelcostum5;
+    private com.penvis.swing.panelcostum panelcostum6;
+    private com.penvis.swing.panelcostum panelcostum7;
+    private com.penvis.swing.panelcostum panelcostum8;
+    private com.penvis.swing.panelcostum panelcostum9;
     // End of variables declaration//GEN-END:variables
 }
