@@ -86,6 +86,7 @@ public class Card extends javax.swing.JPanel {
 
         lbTitle.setBackground(new java.awt.Color(57, 88, 134));
         lbTitle.setFont(new java.awt.Font("SansSerif", 1, 16)); // NOI18N
+        lbTitle.setForeground(new java.awt.Color(57, 88, 134));
         lbTitle.setText("Title");
 
         lbValues.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
