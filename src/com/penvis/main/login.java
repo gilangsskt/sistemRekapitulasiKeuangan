@@ -178,7 +178,7 @@ public class login extends javax.swing.JFrame {
             
             java.sql.Statement stat = conn.createStatement();
 
-            String sql = "select * from tbl_login where username='"+t_username.getText()+"' and password='"+String.valueOf(t_password.getText())+"'";
+            String sql = "select * from table_login where username='"+t_username.getText()+"' and password='"+String.valueOf(t_password.getText())+"'";
 
             ResultSet hasil = stat.executeQuery(sql);
             if (hasil.next()) {
