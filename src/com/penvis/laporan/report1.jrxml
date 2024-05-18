@@ -34,14 +34,14 @@
 	<title>
 		<band height="136" splitType="Stretch">
 			<staticText>
-				<reportElement uuid="5b7ee75e-4d3d-423b-9173-48c187cd4d56" style="Title" x="121" y="0" width="572" height="62"/>
+				<reportElement style="Title" x="121" y="0" width="572" height="62" uuid="5b7ee75e-4d3d-423b-9173-48c187cd4d56"/>
 				<textElement verticalAlignment="Middle">
 					<font pdfFontName="Times-Roman"/>
 				</textElement>
 				<text><![CDATA[REPORT PENDAPATAN]]></text>
 			</staticText>
 			<staticText>
-				<reportElement uuid="ccab5804-9ca8-4d01-a101-cfd867d30750" x="301" y="72" width="174" height="23"/>
+				<reportElement x="301" y="72" width="174" height="23" uuid="ccab5804-9ca8-4d01-a101-cfd867d30750"/>
 				<textElement>
 					<font size="14" isBold="true"/>
 				</textElement>
@@ -55,29 +55,25 @@
 	<columnHeader>
 		<band height="16" splitType="Stretch">
 			<line>
-				<reportElement uuid="df5c70b7-cafd-4e5c-87a2-293983d20c04" positionType="FixRelativeToBottom" x="0" y="15" width="802" height="1"/>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="15" width="802" height="1" uuid="df5c70b7-cafd-4e5c-87a2-293983d20c04"/>
 				<graphicElement>
 					<pen lineWidth="0.5" lineColor="#999999"/>
 				</graphicElement>
 			</line>
 			<staticText>
-				<reportElement uuid="79f27e1e-c2c5-410f-a59c-6738c46c54df" style="Column header" x="0" y="0" width="200" height="15" forecolor="#736343"/>
-				<textElement/>
+				<reportElement style="Column header" x="0" y="0" width="200" height="15" forecolor="#736343" uuid="79f27e1e-c2c5-410f-a59c-6738c46c54df"/>
 				<text><![CDATA[nama_perusahaan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement uuid="f190827a-8aa2-4e12-97f7-3c05afe3ebd6" style="Column header" x="200" y="0" width="200" height="15" forecolor="#736343"/>
-				<textElement/>
+				<reportElement style="Column header" x="200" y="0" width="200" height="15" forecolor="#736343" uuid="f190827a-8aa2-4e12-97f7-3c05afe3ebd6"/>
 				<text><![CDATA[tanggal]]></text>
 			</staticText>
 			<staticText>
-				<reportElement uuid="1c46f44c-9320-4d38-adcd-bdf6c9444ef2" style="Column header" x="400" y="0" width="200" height="15" forecolor="#736343"/>
-				<textElement/>
+				<reportElement style="Column header" x="400" y="0" width="200" height="15" forecolor="#736343" uuid="1c46f44c-9320-4d38-adcd-bdf6c9444ef2"/>
 				<text><![CDATA[sumber_pendapatan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement uuid="171bc0df-f213-4943-9850-44263ce1ba20" style="Column header" x="600" y="0" width="200" height="15" forecolor="#736343"/>
-				<textElement/>
+				<reportElement style="Column header" x="600" y="0" width="200" height="15" forecolor="#736343" uuid="171bc0df-f213-4943-9850-44263ce1ba20"/>
 				<text><![CDATA[jumlah_pendapatan]]></text>
 			</staticText>
 		</band>
@@ -85,25 +81,21 @@
 	<detail>
 		<band height="22" splitType="Stretch">
 			<frame>
-				<reportElement uuid="14908d22-40d8-4f54-9998-2ecffdd9c84c" style="Row" mode="Opaque" x="0" y="0" width="802" height="15"/>
+				<reportElement style="Row" mode="Opaque" x="0" y="0" width="802" height="15" uuid="14908d22-40d8-4f54-9998-2ecffdd9c84c"/>
 				<textField isStretchWithOverflow="true">
-					<reportElement uuid="492e274b-3598-49a8-a830-4283e4a6b973" style="Detail" x="0" y="0" width="200" height="15"/>
-					<textElement/>
+					<reportElement style="Detail" x="0" y="0" width="200" height="15" uuid="492e274b-3598-49a8-a830-4283e4a6b973"/>
 					<textFieldExpression><![CDATA[$F{nama_perusahaan}]]></textFieldExpression>
 				</textField>
 				<textField isStretchWithOverflow="true">
-					<reportElement uuid="194a914f-833b-4750-8bf0-0e2f5c2a2cf6" style="Detail" x="200" y="0" width="200" height="15"/>
-					<textElement/>
+					<reportElement style="Detail" x="200" y="0" width="200" height="15" uuid="194a914f-833b-4750-8bf0-0e2f5c2a2cf6"/>
 					<textFieldExpression><![CDATA[$F{tanggal}]]></textFieldExpression>
 				</textField>
 				<textField isStretchWithOverflow="true">
-					<reportElement uuid="4fc05313-7873-494d-aa39-226ba0302b84" style="Detail" x="400" y="0" width="200" height="15"/>
-					<textElement/>
+					<reportElement style="Detail" x="400" y="0" width="200" height="15" uuid="4fc05313-7873-494d-aa39-226ba0302b84"/>
 					<textFieldExpression><![CDATA[$F{sumber_pendapatan}]]></textFieldExpression>
 				</textField>
 				<textField isStretchWithOverflow="true">
-					<reportElement uuid="b3bc1973-3b52-4f0a-99af-f31d228f4b81" style="Detail" x="600" y="0" width="200" height="15"/>
-					<textElement/>
+					<reportElement style="Detail" x="600" y="0" width="200" height="15" uuid="b3bc1973-3b52-4f0a-99af-f31d228f4b81"/>
 					<textFieldExpression><![CDATA[$F{jumlah_pendapatan}]]></textFieldExpression>
 				</textField>
 			</frame>
@@ -112,7 +104,7 @@
 	<columnFooter>
 		<band height="69" splitType="Stretch">
 			<line>
-				<reportElement uuid="c9c0f977-3353-4658-b761-d74ed56b63ce" positionType="FixRelativeToBottom" x="0" y="3" width="802" height="1"/>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="3" width="802" height="1" uuid="c9c0f977-3353-4658-b761-d74ed56b63ce"/>
 				<graphicElement>
 					<pen lineWidth="0.5" lineColor="#999999"/>
 				</graphicElement>
@@ -122,23 +114,23 @@
 	<pageFooter>
 		<band height="181" splitType="Stretch">
 			<frame>
-				<reportElement uuid="5bd06eb8-8c24-4687-8872-f1a69b703a08" mode="Opaque" x="-21" y="1" width="843" height="24" forecolor="#D0B48E" backcolor="#F2EBDF"/>
+				<reportElement mode="Opaque" x="-21" y="1" width="843" height="24" forecolor="#D0B48E" backcolor="#F2EBDF" uuid="5bd06eb8-8c24-4687-8872-f1a69b703a08"/>
 				<textField evaluationTime="Report">
-					<reportElement uuid="03e3c770-ea8b-41c8-8d26-c9e7d86d87d3" style="Column header" x="783" y="1" width="40" height="20" forecolor="#736343"/>
+					<reportElement style="Column header" x="783" y="1" width="40" height="20" forecolor="#736343" uuid="03e3c770-ea8b-41c8-8d26-c9e7d86d87d3"/>
 					<textElement verticalAlignment="Middle">
 						<font size="10" isBold="false"/>
 					</textElement>
 					<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
 				</textField>
 				<textField>
-					<reportElement uuid="8460ed9a-e3dd-4881-ae3a-e84f6b5ba1fc" style="Column header" x="703" y="1" width="80" height="20" forecolor="#736343"/>
+					<reportElement style="Column header" x="703" y="1" width="80" height="20" forecolor="#736343" uuid="8460ed9a-e3dd-4881-ae3a-e84f6b5ba1fc"/>
 					<textElement textAlignment="Right" verticalAlignment="Middle">
 						<font size="10" isBold="false"/>
 					</textElement>
 					<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
 				</textField>
 				<textField pattern="EEEEE dd MMMMM yyyy">
-					<reportElement uuid="bbff8cb5-f682-4886-888c-41f92fbf778c" style="Column header" x="22" y="1" width="145" height="20" forecolor="#736343"/>
+					<reportElement style="Column header" x="22" y="1" width="145" height="20" forecolor="#736343" uuid="bbff8cb5-f682-4886-888c-41f92fbf778c"/>
 					<textElement verticalAlignment="Middle">
 						<font size="10" isBold="false"/>
 					</textElement>

@@ -408,7 +408,7 @@ public class FormLaporan extends javax.swing.JPanel {
 
     private void bt_lappendapatanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_lappendapatanActionPerformed
         // TODO add your handling code here:
-            try {
+            try{
                 String namaFile = "src/com/penvis/laporan/report1.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
@@ -416,9 +416,10 @@ public class FormLaporan extends javax.swing.JPanel {
                 JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
                 JasperViewer.viewReport(jasperPrint, false);
                 JasperViewer.setDefaultLookAndFeelDecorated(true);
-            }catch (Exception e) {
+            } catch (Exception e) {
                 JOptionPane.showMessageDialog(null, e.getMessage());
             }
+            
     }//GEN-LAST:event_bt_lappendapatanActionPerformed
 
     private void bt_pengeluaranActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_pengeluaranActionPerformed
