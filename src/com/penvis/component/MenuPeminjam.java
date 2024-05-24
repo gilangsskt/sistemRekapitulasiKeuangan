@@ -41,12 +41,12 @@ public class MenuPeminjam extends JPanel {
     
     private void init(){
         listMenu1.addItem(new Model_Menu("dashboard", "Dashboard", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("pendapatan", "Pendapatan", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("pengeluaran", "Pengeluaran", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("kas", "Kas", Model_Menu.MenuType.MENU));
         listMenu1.addItem(new Model_Menu("utang", "Utang", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("piutang", "Piutang", Model_Menu.MenuType.MENU));
-        listMenu1.addItem(new Model_Menu("laporan", "Laporan", Model_Menu.MenuType.MENU));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
+        listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
         listMenu1.addItem(new Model_Menu("", "", Model_Menu.MenuType.EMPTY));
