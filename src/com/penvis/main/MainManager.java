@@ -60,7 +60,7 @@ public class MainManager extends javax.swing.JFrame {
 
         panelBorder1 = new com.penvis.swing.PanelBorder();
         mainPanel = new javax.swing.JPanel();
-        menu = new com.penvis.component.MenuPeminjam();
+        menu = new com.penvis.component.MenuManager();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setUndecorated(true);
@@ -76,9 +76,9 @@ public class MainManager extends javax.swing.JFrame {
         panelBorder1Layout.setHorizontalGroup(
             panelBorder1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(panelBorder1Layout.createSequentialGroup()
-                .addGap(3, 3, 3)
+                .addGap(0, 0, 0)
                 .addComponent(menu, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGap(18, 18, 18)
                 .addComponent(mainPanel, javax.swing.GroupLayout.DEFAULT_SIZE, 935, Short.MAX_VALUE)
                 .addContainerGap())
         );
@@ -146,7 +146,7 @@ public class MainManager extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JPanel mainPanel;
-    private com.penvis.component.MenuPeminjam menu;
+    private com.penvis.component.MenuManager menu;
     private com.penvis.swing.PanelBorder panelBorder1;
     // End of variables declaration//GEN-END:variables
 }
