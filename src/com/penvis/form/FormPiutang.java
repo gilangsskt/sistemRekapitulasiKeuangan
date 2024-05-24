@@ -64,7 +64,7 @@ public class FormPiutang extends javax.swing.JPanel {
         PanelIsi.setRoundTopRight(20);
 
         jLabel2.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
-        jLabel2.setText("Nama Anggota");
+        jLabel2.setText("Nama ");
 
         tnama.setBackground(new java.awt.Color(247, 247, 247));
         tnama.addActionListener(new java.awt.event.ActionListener() {
@@ -92,7 +92,7 @@ public class FormPiutang extends javax.swing.JPanel {
         });
 
         jLabel4.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
-        jLabel4.setText("Pinjaman Atas Nama Anggota");
+        jLabel4.setText("Pinjaman Atas Nama ");
 
         jLabel5.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
         jLabel5.setText("Penerima Piutang");
