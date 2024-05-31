@@ -25,7 +25,18 @@ public class login extends javax.swing.JFrame {
         setBackground(new Color(0,0,0,0));
         
     }
-
+    
+    private boolean loginUser(String tableName, String username, String password) {
+        try {
+            java.sql.Statement stat = conn.createStatement();
+            String sql = "SELECT * FROM " + tableName + " WHERE username='" + username + "' AND password='" + password + "'";
+            ResultSet hasil = stat.executeQuery(sql);
+            return hasil.next();
+        } catch (SQLException e) {
+            e.printStackTrace();
+            return false;
+        }
+    }
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -175,27 +186,36 @@ public class login extends javax.swing.JFrame {
     private void wwqActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_wwqActionPerformed
         // TODO add your handling code here:
          try {
-            
             java.sql.Statement stat = conn.createStatement();
+            String username = t_username.getText();
+            String password = String.valueOf(t_password.getText());
 
-            String sql = "select * from table_login where username='"+t_username.getText()+"' and password='"+String.valueOf(t_password.getText())+"'";
-
-            ResultSet hasil = stat.executeQuery(sql);
-            if (hasil.next()) {
+            // Check in admin table
+            if (loginUser("tb_admin", username, password)) {
                 Main m1 = new Main();
                 m1.setVisible(true);
-                
+                dispose();
+            }
+            // Check in peminjam table
+            else if (loginUser("tb_peminjam", username, password)) {
+                MainPeminjam m2 = new MainPeminjam();
+                m2.setVisible(true);
+                dispose();
+            }
+            // Check in manajer table
+            else if (loginUser("tb_manajer", username, password)) {
+                MainManager m3 = new MainManager();
+                m3.setVisible(true);
                 dispose();
             } else {
-                
                 JOptionPane.showMessageDialog(null, "username atau password salah");
             }
-            
         } catch (SQLException e) {
-            
+            e.printStackTrace();
         }
+         
     }//GEN-LAST:event_wwqActionPerformed
-
+    
     private void close2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_close2MouseClicked
         // TODO add your handling code here:
         dispose();
