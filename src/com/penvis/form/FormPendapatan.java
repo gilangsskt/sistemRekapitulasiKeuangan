@@ -10,9 +10,11 @@ import com.penvis.datechooser.SelectedDate;
 import java.awt.Color;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.text.SimpleDateFormat;
 import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
 import koneksi.koneksi;
 
 /**
@@ -21,6 +23,7 @@ import koneksi.koneksi;
  */
 public class FormPendapatan extends javax.swing.JPanel {
     private DateChooser chdate = new DateChooser();
+    private DefaultTableModel tabmode;
 
     /**
      * Creates new form FormKas2
@@ -30,6 +33,31 @@ public class FormPendapatan extends javax.swing.JPanel {
     public FormPendapatan() {
         initComponents();
         setOpaque(false);
+    }
+    
+    protected void datatabel(){
+        Object[] Baris ={"ID Guru", "Nama Guru", "Tanggal Lahir" ,"Mata Pelajaran", "Alamat" };
+        tabmode = new DefaultTableModel(null, Baris);
+        tabel.setModel(tabmode);
+        String sql = "select * from tb_guru";
+        try{
+            java.sql.Statement stat = conn.createStatement();
+            ResultSet hasil = stat.executeQuery(sql);
+            while(hasil.next()){
+                String a = hasil.getNString("id_guru");
+                String b = hasil.getNString("nama_guru");
+                String c = hasil.getNString("tgl_lahir");
+                String d = hasil.getNString("mapel");
+                String e = hasil.getNString("alamat");
+                
+                String[] data ={a,b,c,d,e};
+                tabmode.addRow(data);
+            }
+        
+        
+        }catch (Exception e){
+        }
+    
     }
 
     /**
@@ -57,7 +85,7 @@ public class FormPendapatan extends javax.swing.JPanel {
         costumButton1 = new com.penvis.component.CostumButton();
         costumButton2 = new com.penvis.component.CostumButton();
         jScrollPane3 = new javax.swing.JScrollPane();
-        jTable1 = new javax.swing.JTable();
+        tabel = new javax.swing.JTable();
         ubah = new com.penvis.component.CostumButton();
         costumButton4 = new com.penvis.component.CostumButton();
 
@@ -133,7 +161,7 @@ public class FormPendapatan extends javax.swing.JPanel {
         costumButton2.setText("Batal");
         costumButton2.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
 
-        jTable1.setModel(new javax.swing.table.DefaultTableModel(
+        tabel.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null},
                 {null, null, null, null},
@@ -144,7 +172,7 @@ public class FormPendapatan extends javax.swing.JPanel {
                 "Nama Admin", "Tanggal", "Sumber", "Jumlah"
             }
         ));
-        jScrollPane3.setViewportView(jTable1);
+        jScrollPane3.setViewportView(tabel);
 
         ubah.setBackground(new java.awt.Color(94, 158, 67));
         ubah.setForeground(new java.awt.Color(255, 255, 255));
@@ -311,8 +339,8 @@ public class FormPendapatan extends javax.swing.JPanel {
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
-    private javax.swing.JTable jTable1;
     private com.penvis.swing.panelcostum panelcostum1;
+    private javax.swing.JTable tabel;
     private com.penvis.swing.MyTextField tjumlah;
     private com.penvis.swing.MyTextField tnama;
     private com.penvis.swing.MyTextField tsumber;
