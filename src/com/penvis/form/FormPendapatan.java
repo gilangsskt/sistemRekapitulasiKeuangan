@@ -36,21 +36,20 @@ public class FormPendapatan extends javax.swing.JPanel {
     }
     
     protected void datatabel(){
-        Object[] Baris ={"ID Guru", "Nama Guru", "Tanggal Lahir" ,"Mata Pelajaran", "Alamat" };
+        Object[] Baris ={"Nama Admin", "Tanggal" ,"Sumber", "Jumlah" };
         tabmode = new DefaultTableModel(null, Baris);
         tabel.setModel(tabmode);
-        String sql = "select * from tb_guru";
+        String sql = "select * from pendapatan";
         try{
             java.sql.Statement stat = conn.createStatement();
             ResultSet hasil = stat.executeQuery(sql);
             while(hasil.next()){
-                String a = hasil.getNString("id_guru");
-                String b = hasil.getNString("nama_guru");
-                String c = hasil.getNString("tgl_lahir");
-                String d = hasil.getNString("mapel");
-                String e = hasil.getNString("alamat");
+                String a = hasil.getNString("nama_perusahaan");
+                String b = hasil.getNString("tanggal");
+                String c = hasil.getNString("sumber_pendapatan");
+                String d = hasil.getNString("jumlah_pendapatan");
                 
-                String[] data ={a,b,c,d,e};
+                String[] data ={a,b,c,d};
                 tabmode.addRow(data);
             }
         

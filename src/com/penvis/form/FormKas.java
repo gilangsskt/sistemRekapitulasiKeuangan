@@ -8,8 +8,10 @@ package com.penvis.form;
 import java.awt.Color;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
 import koneksi.koneksi;
 
 /**
@@ -17,6 +19,7 @@ import koneksi.koneksi;
  * @author eno
  */
 public class FormKas extends javax.swing.JPanel {
+    private DefaultTableModel tabmode;
 
     /**
      * Creates new form FormKas
@@ -25,6 +28,31 @@ public class FormKas extends javax.swing.JPanel {
     public FormKas() {
         initComponents();
         setOpaque(false);
+    }
+    
+    protected void datatabel(){
+        Object[] Baris ={"Nama Admin", "Sumber Kas Masuk" ,"Jumlah Kas Masuk", "Sumber Kas Masuk", "Total Kas Keluar" };
+        tabmode = new DefaultTableModel(null, Baris);
+        tabel.setModel(tabmode);
+        String sql = "select * from pendapatan";
+        try{
+            java.sql.Statement stat = conn.createStatement();
+            ResultSet hasil = stat.executeQuery(sql);
+            while(hasil.next()){
+                String a = hasil.getNString("nama_perusahaan");
+                String b = hasil.getNString("sumber_kas_masuk");
+                String c = hasil.getNString("jumlah_kas_masuk");
+                String d = hasil.getNString("sumber_kas_keluar");
+                String e = hasil.getNString("jumlah_kas_keluar");
+                
+                String[] data ={a,b,c,d,e};
+                tabmode.addRow(data);
+            }
+        
+        
+        }catch (Exception e){
+        }
+    
     }
 
     /**
@@ -54,7 +82,7 @@ public class FormKas extends javax.swing.JPanel {
         costumButton2 = new com.penvis.component.CostumButton();
         costumButton3 = new com.penvis.component.CostumButton();
         jScrollPane3 = new javax.swing.JScrollPane();
-        jTable2 = new javax.swing.JTable();
+        tabel = new javax.swing.JTable();
         ubah = new com.penvis.component.CostumButton();
         costumButton5 = new com.penvis.component.CostumButton();
 
@@ -149,7 +177,7 @@ public class FormKas extends javax.swing.JPanel {
         costumButton3.setText("Batal");
         costumButton3.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
 
-        jTable2.setModel(new javax.swing.table.DefaultTableModel(
+        tabel.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null, null},
                 {null, null, null, null, null},
@@ -160,7 +188,7 @@ public class FormKas extends javax.swing.JPanel {
                 "Nama Admin", "Sumber Kas Masuk", "Jumlah Kas Masuk", "Sumber Kas Keluar", "Total Kas Keluar"
             }
         ));
-        jScrollPane3.setViewportView(jTable2);
+        jScrollPane3.setViewportView(tabel);
 
         ubah.setBackground(new java.awt.Color(94, 158, 67));
         ubah.setForeground(new java.awt.Color(255, 255, 255));
@@ -278,7 +306,7 @@ public class FormKas extends javax.swing.JPanel {
                 .addComponent(jLabel7)
                 .addGap(18, 18, 18)
                 .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 520, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(27, Short.MAX_VALUE))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
     }// </editor-fold>//GEN-END:initComponents
 
@@ -345,7 +373,7 @@ public class FormKas extends javax.swing.JPanel {
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JTable jTable1;
-    private javax.swing.JTable jTable2;
+    private javax.swing.JTable tabel;
     private com.penvis.swing.MyTextField tjumlahkas;
     private com.penvis.swing.MyTextField tkeluar;
     private com.penvis.swing.MyTextField tmasuk;
