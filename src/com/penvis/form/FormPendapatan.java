@@ -337,6 +337,7 @@ public class FormPendapatan extends javax.swing.JPanel {
         // TODO add your handling code here:
         int bar = tabel.getSelectedRow();
 
+        
         String a = tabmode.getValueAt(bar, 0).toString();
         String b = tabmode.getValueAt(bar, 1).toString();
         String c = tabmode.getValueAt(bar, 2).toString();
