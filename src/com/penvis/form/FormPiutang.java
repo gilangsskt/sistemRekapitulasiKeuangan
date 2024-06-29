@@ -28,6 +28,7 @@ public class FormPiutang extends javax.swing.JPanel {
     public FormPiutang() {
         initComponents();
         setOpaque(false);
+        datatabel();
     }
     
        protected void datatabel(){
