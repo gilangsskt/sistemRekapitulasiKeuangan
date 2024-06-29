@@ -36,7 +36,6 @@ public class Menu extends JPanel {
         setOpaque(false);
         listMenu1.setOpaque(false);
         init();
-        
     }
     
     private void init(){
