@@ -28,6 +28,7 @@ public class FormKas extends javax.swing.JPanel {
     public FormKas() {
         initComponents();
         setOpaque(false);
+        datatabel();
     }
     
     protected void datatabel(){

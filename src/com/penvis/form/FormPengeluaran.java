@@ -28,6 +28,7 @@ public class FormPengeluaran extends javax.swing.JPanel {
     public FormPengeluaran() {
         initComponents();
         setOpaque(false);
+        datatabel();
     }
         protected void datatabel(){
         Object[] Baris ={"Nama Admin", "Tanggal" ,"Kategori", "Jumlah" };

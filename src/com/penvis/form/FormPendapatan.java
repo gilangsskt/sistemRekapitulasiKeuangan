@@ -33,6 +33,7 @@ public class FormPendapatan extends javax.swing.JPanel {
     public FormPendapatan() {
         initComponents();
         setOpaque(false);
+        datatabel();
     }
     
     protected void datatabel(){
