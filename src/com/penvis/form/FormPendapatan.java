@@ -342,13 +342,11 @@ public class FormPendapatan extends javax.swing.JPanel {
         String b = tabmode.getValueAt(bar, 1).toString();
         String c = tabmode.getValueAt(bar, 2).toString();
         String d = tabmode.getValueAt(bar, 3).toString();
-        String e = tabmode.getValueAt(bar, 4).toString();
 
         tnama.setText(a);
-        tnama.setText(b);
-        ttanggal.setText(c);
-        tsumber.setText(d);
-        tjumlah.setText(e);
+        ttanggal.setText(b);
+        tsumber.setText(c);
+        tjumlah.setText(d);
     }//GEN-LAST:event_tabelMouseClicked
 
 

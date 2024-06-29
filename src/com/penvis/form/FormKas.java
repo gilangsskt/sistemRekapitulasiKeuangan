@@ -189,6 +189,11 @@ public class FormKas extends javax.swing.JPanel {
                 "Nama Admin", "Sumber Kas Masuk", "Jumlah Kas Masuk", "Sumber Kas Keluar", "Total Kas Keluar"
             }
         ));
+        tabel.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tabelMouseClicked(evt);
+            }
+        });
         jScrollPane3.setViewportView(tabel);
 
         ubah.setBackground(new java.awt.Color(94, 158, 67));
@@ -357,6 +362,24 @@ public class FormKas extends javax.swing.JPanel {
     private void costumButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton5ActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_costumButton5ActionPerformed
+
+    private void tabelMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tabelMouseClicked
+        // TODO add your handling code here:
+         int bar = tabel.getSelectedRow();
+
+        
+        String a = tabmode.getValueAt(bar, 0).toString();
+        String b = tabmode.getValueAt(bar, 1).toString();
+        String c = tabmode.getValueAt(bar, 2).toString();
+        String d = tabmode.getValueAt(bar, 3).toString();
+        String e = tabmode.getValueAt(bar, 4).toString();
+
+        tnama.setText(a);
+        tmasuk.setText(b);
+        tjumlahkas.setText(c);
+        tkeluar.setText(d);
+        ttotal.setText(e);
+    }//GEN-LAST:event_tabelMouseClicked
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

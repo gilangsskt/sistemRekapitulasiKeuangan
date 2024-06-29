@@ -175,6 +175,11 @@ public class FormPiutang extends javax.swing.JPanel {
                 "Nama", "Tanggal", "Pinjaman Atas Nama", "Penerima Piutang", "Jumlah Piutang"
             }
         ));
+        tabel.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tabelMouseClicked(evt);
+            }
+        });
         jScrollPane2.setViewportView(tabel);
 
         javax.swing.GroupLayout PanelIsiLayout = new javax.swing.GroupLayout(PanelIsi);
@@ -302,6 +307,24 @@ public class FormPiutang extends javax.swing.JPanel {
             JOptionPane.showMessageDialog(null, "data gagal disimpan ");
         }
     }//GEN-LAST:event_costumButton2ActionPerformed
+
+    private void tabelMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tabelMouseClicked
+        // TODO add your handling code here:
+         int bar = tabel.getSelectedRow();
+
+        
+        String a = tabmode.getValueAt(bar, 0).toString();
+        String b = tabmode.getValueAt(bar, 1).toString();
+        String c = tabmode.getValueAt(bar, 2).toString();
+        String d = tabmode.getValueAt(bar, 3).toString();
+        String e = tabmode.getValueAt(bar, 4).toString();
+
+        tnama.setText(a);
+        ttanggal.setText(b);
+        tpinjaman.setText(c);
+        tpenerima.setText(d);
+        tjumlah.setText(e);
+    }//GEN-LAST:event_tabelMouseClicked
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
