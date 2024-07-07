@@ -53,11 +53,11 @@ public class FormUtang extends javax.swing.JPanel {
         costumButton1 = new com.penvis.component.CostumButton();
         jLabel1 = new javax.swing.JLabel();
 
-        date.setForeground(new java.awt.Color(123, 146, 10));
+        date.setForeground(new java.awt.Color(57, 88, 134));
         date.setDateFormat("yyyy-MM-dd");
         date.setTextRefernce(ttanggal);
 
-        date1.setForeground(new java.awt.Color(123, 146, 10));
+        date1.setForeground(new java.awt.Color(57, 88, 134));
         date1.setDateFormat("yyyy-MM-dd");
         date1.setTextRefernce(ttenggat);
 

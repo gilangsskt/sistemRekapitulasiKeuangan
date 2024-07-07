@@ -7,13 +7,19 @@ package com.penvis.form;
 
 import com.penvis.datechooser.DateChooser;
 import com.penvis.datechooser.SelectedDate;
+import com.penvis.swing.TableHeader;
 import java.awt.Color;
+import java.awt.Component;
+import java.math.BigDecimal;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.text.SimpleDateFormat;
+import java.util.Date;
 import javax.swing.JOptionPane;
+import javax.swing.JTable;
+import javax.swing.table.DefaultTableCellRenderer;
 import javax.swing.table.DefaultTableModel;
 import koneksi.koneksi;
 
@@ -33,11 +39,20 @@ public class FormPendapatan extends javax.swing.JPanel {
     public FormPendapatan() {
         initComponents();
         setOpaque(false);
+        kosong();
         datatabel();
+        tabel.getTableHeader().setDefaultRenderer(new DefaultTableCellRenderer(){
+            @Override
+            public Component getTableCellRendererComponent(JTable table, Object value, boolean isSelected, boolean hasFocus, int row, int column) {
+                    TableHeader header = new TableHeader(value + "");
+                    
+                    return header;
+            }
+        });
     }
     
     protected void datatabel(){
-        Object[] Baris ={"Nama Admin", "Tanggal" ,"Sumber", "Jumlah" };
+        Object[] Baris ={"ID Pendapatan", "Nama Admin", "Tanggal" ,"Sumber", "Jumlah"};
         tabmode = new DefaultTableModel(null, Baris);
         tabel.setModel(tabmode);
         String sql = "select * from pendapatan";
@@ -45,19 +60,31 @@ public class FormPendapatan extends javax.swing.JPanel {
             java.sql.Statement stat = conn.createStatement();
             ResultSet hasil = stat.executeQuery(sql);
             while(hasil.next()){
-                String a = hasil.getNString("nama_perusahaan");
-                String b = hasil.getNString("tanggal");
-                String c = hasil.getNString("sumber_pendapatan");
-                String d = hasil.getNString("jumlah_pendapatan");
+                int a = hasil.getInt("id_pendapatan");
+                String b = hasil.getNString("nama_admin");
+                Date c = hasil.getDate("tanggal");
+                String d = hasil.getNString("sumber_pendapatan");
+                BigDecimal e = hasil.getBigDecimal("jumlah_pendapatan");
+
                 
-                String[] data ={a,b,c,d};
-                tabmode.addRow(data);
+                String idPendapatan = Integer.toString(a);
+                String tanggalPendapatan = c.toString();
+                String jumlahPendapatan = e.stripTrailingZeros().toPlainString();
+                
+                String[] data = {idPendapatan, b, tanggalPendapatan, d, jumlahPendapatan};
+            tabmode.addRow(data);
             }
         
         
         }catch (Exception e){
         }
     
+    }
+    protected void kosong(){
+        tnama.setText("");
+        ttanggal.setText("");
+        tsumber.setText("");
+        tjumlah.setText("");
     }
 
     /**
@@ -70,6 +97,7 @@ public class FormPendapatan extends javax.swing.JPanel {
     private void initComponents() {
 
         date = new com.penvis.datechooser.DateChooser();
+        tid = new com.penvis.swing.MyTextField();
         jScrollPane1 = new javax.swing.JScrollPane();
         jLabel1 = new javax.swing.JLabel();
         jScrollPane2 = new javax.swing.JScrollPane();
@@ -87,11 +115,20 @@ public class FormPendapatan extends javax.swing.JPanel {
         jScrollPane3 = new javax.swing.JScrollPane();
         tabel = new javax.swing.JTable();
         ubah = new com.penvis.component.CostumButton();
-        costumButton4 = new com.penvis.component.CostumButton();
+        btHapus = new com.penvis.component.CostumButton();
 
         date.setForeground(new java.awt.Color(57, 88, 134));
+        date.setToolTipText("");
         date.setDateFormat("yyyy-MM-dd");
         date.setTextRefernce(ttanggal);
+
+        tid.setBackground(new java.awt.Color(247, 247, 247));
+        tid.setHint("Admin A");
+        tid.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                tidActionPerformed(evt);
+            }
+        });
 
         jLabel1.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
         jLabel1.setText("Form Pendapatan");
@@ -160,16 +197,21 @@ public class FormPendapatan extends javax.swing.JPanel {
 
         costumButton2.setText("Batal");
         costumButton2.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        costumButton2.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                costumButton2ActionPerformed(evt);
+            }
+        });
 
         tabel.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null}
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null}
             },
             new String [] {
-                "Nama Admin", "Tanggal", "Sumber", "Jumlah"
+                "ID Pendapatan", "Nama Admin", "Tanggal", "Sumber", "Jumlah"
             }
         ));
         tabel.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -190,14 +232,14 @@ public class FormPendapatan extends javax.swing.JPanel {
             }
         });
 
-        costumButton4.setBackground(new java.awt.Color(206, 22, 22));
-        costumButton4.setForeground(new java.awt.Color(255, 255, 255));
-        costumButton4.setText("Hapus");
-        costumButton4.setDoubleBuffered(true);
-        costumButton4.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
-        costumButton4.addActionListener(new java.awt.event.ActionListener() {
+        btHapus.setBackground(new java.awt.Color(206, 22, 22));
+        btHapus.setForeground(new java.awt.Color(255, 255, 255));
+        btHapus.setText("Hapus");
+        btHapus.setDoubleBuffered(true);
+        btHapus.setFont(new java.awt.Font("SansSerif", 1, 12)); // NOI18N
+        btHapus.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                costumButton4ActionPerformed(evt);
+                btHapusActionPerformed(evt);
             }
         });
 
@@ -214,7 +256,7 @@ public class FormPendapatan extends javax.swing.JPanel {
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(ubah, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(costumButton4, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(btHapus, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(costumButton2, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(39, 39, 39))
@@ -254,7 +296,7 @@ public class FormPendapatan extends javax.swing.JPanel {
                         .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(costumButton1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(costumButton2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(costumButton4, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btHapus, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(ubah, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 298, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
@@ -307,7 +349,7 @@ public class FormPendapatan extends javax.swing.JPanel {
 
     private void costumButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton1ActionPerformed
         // TODO add your handling code here:String sql = "insert into pendapatan values (?,?,?,?)";
-        String sql = "insert into pendapatan values (?,?,?,?)";
+        String sql = "insert into pendapatan(nama_admin, tanggal, sumber_pendapatan, jumlah_pendapatan) values (?,?,?,?)";
         try {
             PreparedStatement stat = conn.prepareStatement(sql);
             stat.setString(1, tnama.getText());
@@ -316,6 +358,8 @@ public class FormPendapatan extends javax.swing.JPanel {
             stat.setString(4, tjumlah.getText());
             stat.executeUpdate();
             JOptionPane.showMessageDialog(null, "Data berhasil disimpan");
+            kosong();
+            datatabel();
 
         }catch(SQLException e){
             JOptionPane.showMessageDialog(null, "data gagal disimpan ");
@@ -325,13 +369,51 @@ public class FormPendapatan extends javax.swing.JPanel {
 
     private void ubahActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ubahActionPerformed
         // TODO add your handling code here:
+        try{
+            
+            String sql = "update pendapatan set nama_admin=?, tanggal=?, "
+                    + "sumber_pendapatan=?, jumlah_pendapatan=? where id_pendapatan=?";
+            PreparedStatement stat = conn.prepareStatement(sql);
+            
+            stat.setString(1, tnama.getText());
+            stat.setString(2, ttanggal.getText());
+            stat.setString(3, tsumber.getText());
+            stat.setString(4, tjumlah.getText());
+            stat.setString(5, tid.getText());
+            
+            
+            stat.executeUpdate();
+            
+            
+            JOptionPane.showMessageDialog(null, "data berhasil diubah");
+            datatabel();
+            kosong();
+        } catch(SQLException e){
+            JOptionPane.showMessageDialog(null, "data gagal diubah");
+        }
     }//GEN-LAST:event_ubahActionPerformed
 
-    private void costumButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton4ActionPerformed
+    private void btHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btHapusActionPerformed
         // TODO add your handling code here:
+        int ok = JOptionPane.showConfirmDialog(null,"hapus", "Konfirmasi Dialog", JOptionPane.YES_NO_CANCEL_OPTION);
+        if (ok == 0){
+            String sql = "delete from pendapatan where id_pendapatan='"+tid.getText()+"'";
+            try{
+                PreparedStatement stat = conn.prepareStatement(sql);
+                stat.executeUpdate();
+                
+                JOptionPane.showMessageDialog(null, "data berhasil ");
+                kosong();
+                tnama.requestFocus();
+                datatabel();
+            }catch(SQLException e){
+                JOptionPane.showMessageDialog(null,"data gagal dihapus");
+        }
         
         
-    }//GEN-LAST:event_costumButton4ActionPerformed
+        }
+        
+    }//GEN-LAST:event_btHapusActionPerformed
 
     private void tabelMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tabelMouseClicked
         // TODO add your handling code here:
@@ -342,18 +424,29 @@ public class FormPendapatan extends javax.swing.JPanel {
         String b = tabmode.getValueAt(bar, 1).toString();
         String c = tabmode.getValueAt(bar, 2).toString();
         String d = tabmode.getValueAt(bar, 3).toString();
-
-        tnama.setText(a);
-        ttanggal.setText(b);
-        tsumber.setText(c);
-        tjumlah.setText(d);
+        String e = tabmode.getValueAt(bar, 4).toString();
+        
+        tid.setText(a);
+        tnama.setText(b);
+        ttanggal.setText(c);
+        tsumber.setText(d);
+        tjumlah.setText(e);
     }//GEN-LAST:event_tabelMouseClicked
+
+    private void costumButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton2ActionPerformed
+        // TODO add your handling code here:
+        kosong();
+    }//GEN-LAST:event_costumButton2ActionPerformed
+
+    private void tidActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tidActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_tidActionPerformed
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private com.penvis.component.CostumButton btHapus;
     private com.penvis.component.CostumButton costumButton1;
     private com.penvis.component.CostumButton costumButton2;
-    private com.penvis.component.CostumButton costumButton4;
     private com.penvis.datechooser.DateChooser date;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
@@ -365,6 +458,7 @@ public class FormPendapatan extends javax.swing.JPanel {
     private javax.swing.JScrollPane jScrollPane3;
     private com.penvis.swing.panelcostum panelcostum1;
     private javax.swing.JTable tabel;
+    private com.penvis.swing.MyTextField tid;
     private com.penvis.swing.MyTextField tjumlah;
     private com.penvis.swing.MyTextField tnama;
     private com.penvis.swing.MyTextField tsumber;
