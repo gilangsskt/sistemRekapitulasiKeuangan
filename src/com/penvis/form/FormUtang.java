@@ -242,7 +242,7 @@ public class FormUtang extends javax.swing.JPanel {
     private void costumButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton1ActionPerformed
         // TODO add your handling code here:String sql = "insert into pendapatan values (?,?,?,?)";
         
-       String sql = "insert into utang values (?,?,?,?,?)";
+       String sql = "insert into utang(nama_peminjam, tanggal_utang, pemberi_utang, jumlah_utang, tenggat_waktu) values (?,?,?,?,?)";
         try {
             PreparedStatement stat = conn.prepareStatement(sql);
             stat.setString(1, tnama.getText());

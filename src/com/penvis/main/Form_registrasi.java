@@ -164,14 +164,14 @@ public class Form_registrasi extends javax.swing.JFrame {
             hapuslayar();
         }else{
             Class.forName("com.mysql.jdbc.Driver");
-            con = DriverManager.getConnection("jdbc:mysql://localhost/project_dursaw","root","");
+            con = DriverManager.getConnection("jdbc:mysql://localhost/project_pemvis_8","root","");
             st = con.createStatement();
-            String simpan = "insert into data_anggota values ('"+txtusername.getText()+"','"+String.valueOf(txtpassword.getPassword())+"','"+txtnama.getText()+"')";
+            String simpan = "insert into tb_peminjam(username, password, namaPeminjam) values ('"+txtusername.getText()+"','"+String.valueOf(txtpassword.getPassword())+"','"+txtnama.getText()+"')";
             st=con.createStatement();
             int SA = st.executeUpdate(simpan);
             JOptionPane.showMessageDialog(null, "Registrasi Berhasil");
             this.setVisible(false);
-            new Form_login().setVisible(true);
+            new login().setVisible(true);
         }
         }catch(Exception e){
             JOptionPane.showMessageDialog(this, "Akun sudah ada/duplikat","Pesan",JOptionPane.WARNING_MESSAGE);

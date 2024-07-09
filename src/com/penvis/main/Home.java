@@ -86,7 +86,7 @@ public class Home extends javax.swing.JFrame {
     private void btregisterActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btregisterActionPerformed
         // TODO add your handling code here:
         this.dispose();
-        new Form_registrasi_data().setVisible(true);
+        new Form_registrasi().setVisible(true);
     }//GEN-LAST:event_btregisterActionPerformed
 
     /**

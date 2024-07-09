@@ -178,7 +178,7 @@ public class login extends javax.swing.JFrame {
 
     private void refisMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_refisMouseClicked
         // TODO add your handling code here:
-        Form_registrasi_data m2 = new Form_registrasi_data();
+        Form_registrasi m2 = new Form_registrasi();
                 m2.setVisible(true);
                 dispose();
     }//GEN-LAST:event_refisMouseClicked
