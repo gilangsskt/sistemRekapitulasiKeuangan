@@ -246,7 +246,7 @@ public class FormLaporan extends javax.swing.JPanel {
         panelcostum11.setRoundTopRight(15);
 
         jLabel9.setFont(new java.awt.Font("SansSerif", 0, 16)); // NOI18N
-        jLabel9.setText("Laporan Admin");
+        jLabel9.setText("Laporan Peminjam");
 
         bt_admin.setBackground(new java.awt.Color(57, 88, 134));
         bt_admin.setForeground(new java.awt.Color(255, 255, 255));
@@ -393,7 +393,7 @@ public class FormLaporan extends javax.swing.JPanel {
         // TODO add your handling code here:
          
             try {
-                String namaFile = "src/com/penvis/laporan/report3.jasper";
+                String namaFile = "src/com/penvis/laporan/DataKas.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
                 JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
@@ -409,7 +409,7 @@ public class FormLaporan extends javax.swing.JPanel {
     private void bt_lappendapatanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_lappendapatanActionPerformed
         // TODO add your handling code here:
             try{
-                String namaFile = "src/com/penvis/laporan/report1.jasper";
+                String namaFile = "src/com/penvis/laporan/DataPendapatan.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
                 JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
@@ -425,7 +425,7 @@ public class FormLaporan extends javax.swing.JPanel {
     private void bt_pengeluaranActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_pengeluaranActionPerformed
         // TODO add your handling code here:
             try{
-                String namaFile = "src/com/penvis/laporan/report2.jasper";
+                String namaFile = "src/com/penvis/laporan/DataPengeluaran.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
                 JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
@@ -440,7 +440,7 @@ public class FormLaporan extends javax.swing.JPanel {
     private void bt_utangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_utangActionPerformed
         // TODO add your handling code here:
             try {
-                String namaFile = "src/com/penvis/laporan/report4.jasper";
+                String namaFile = "src/com/penvis/laporan/DataUtang.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
                 JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
@@ -455,7 +455,7 @@ public class FormLaporan extends javax.swing.JPanel {
     private void bt_piutangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_piutangActionPerformed
         // TODO add your handling code here:
         try {
-                String namaFile = "src/com/penvis/laporan/report5.jasper";
+                String namaFile = "src/com/penvis/laporan/DataPiutang.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
                 JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
@@ -470,7 +470,7 @@ public class FormLaporan extends javax.swing.JPanel {
     private void bt_adminActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_adminActionPerformed
         // TODO add your handling code here:
             try {
-                String namaFile = "src/com/penvis/laporan/report6.jasper";
+                String namaFile = "src/com/penvis/laporan/DataPeminjam.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
                 JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
@@ -490,15 +490,9 @@ public class FormLaporan extends javax.swing.JPanel {
     private com.penvis.component.CostumButton bt_pengeluaran;
     private com.penvis.component.CostumButton bt_piutang;
     private com.penvis.component.CostumButton bt_utang;
-    private com.penvis.component.CostumButton costumButton3;
-    private com.penvis.component.CostumButton costumButton4;
-    private com.penvis.component.CostumButton costumButton6;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel10;
-    private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
     private javax.swing.JLabel jLabel6;
     private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
@@ -507,10 +501,7 @@ public class FormLaporan extends javax.swing.JPanel {
     private com.penvis.swing.panelcostum panelcostum10;
     private com.penvis.swing.panelcostum panelcostum11;
     private com.penvis.swing.panelcostum panelcostum3;
-    private com.penvis.swing.panelcostum panelcostum4;
-    private com.penvis.swing.panelcostum panelcostum5;
     private com.penvis.swing.panelcostum panelcostum6;
-    private com.penvis.swing.panelcostum panelcostum7;
     private com.penvis.swing.panelcostum panelcostum8;
     private com.penvis.swing.panelcostum panelcostum9;
     // End of variables declaration//GEN-END:variables

@@ -2,6 +2,7 @@
 package com.penvis.main;
 
 import com.penvis.event.EventMenuSelected;
+import com.penvis.form.FormAdmin;
 import com.penvis.form.FormKas;
 import com.penvis.form.FormLaporan;
 import com.penvis.form.FormPendapatan;
@@ -40,7 +41,7 @@ public class Main extends javax.swing.JFrame {
                 }else if(index == 4){
                     setForm(new FormPiutang());
                 }else if(index == 5){
-                    setForm(new FormPiutang());
+                    setForm(new FormAdmin());
                 }else if(index == 6){
                     setForm(new FormLaporan());
                 }else if(index == 11){

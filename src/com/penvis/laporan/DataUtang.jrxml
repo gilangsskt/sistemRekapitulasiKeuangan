@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="14c6d9e8-4d92-4061-a682-653e7e5f70e9">
+	<property name="ireport.zoom" value="1.6500000000000006"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[SELECT * FROM utang]]>
+	</queryString>
+	<field name="id_utang" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama_peminjam" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tanggal_utang" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="pemberi_utang" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jumlah_utang" class="java.math.BigDecimal">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tenggat_waktu" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="109" splitType="Stretch">
+			<line>
+				<reportElement x="27" y="103" width="509" height="1" uuid="776988b1-070e-4f77-9500-b21360cc1e84"/>
+			</line>
+			<image hAlign="Center" vAlign="Middle">
+				<reportElement x="19" y="17" width="195" height="76" uuid="db4ace73-51c3-4d8a-b2b0-7d372cca85e5"/>
+				<imageExpression><![CDATA["C:\\Dev\\ProjekKelompokPenvis\\src\\com\\penvis\\icon\\Logo_Medium.png"]]></imageExpression>
+			</image>
+			<image hAlign="Right" vAlign="Middle">
+				<reportElement x="218" y="17" width="318" height="76" uuid="e4e850a3-d5b2-4024-998e-f762665657b4"/>
+				<imageExpression><![CDATA["C:\\Dev\\ProjekKelompokPenvis\\src\\com\\penvis\\icon\\Alamat-Mega.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="44" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="555" height="44" uuid="0f903b41-1cc6-4864-b033-97723ad16356"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="20" isBold="true" isUnderline="true"/>
+				</textElement>
+				<text><![CDATA[DATA UTANG]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="30" splitType="Stretch">
+			<rectangle>
+				<reportElement x="19" y="10" width="517" height="20" backcolor="#999999" uuid="31091be5-9973-4590-9efb-c6dcf422ef5c"/>
+			</rectangle>
+			<staticText>
+				<reportElement mode="Transparent" x="19" y="10" width="50" height="20" forecolor="#FFFFFF" backcolor="#4266AE" uuid="4369347a-0797-4b0b-a435-31d524c1f0a1"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Transparent" x="69" y="10" width="96" height="20" forecolor="#FFFFFF" backcolor="#4266AE" uuid="f5354858-f80c-42a5-a53f-2ec76186ad60"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama Peminjam]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Transparent" x="165" y="10" width="89" height="20" forecolor="#FFFFFF" backcolor="#4266AE" uuid="1907b5a2-101e-40a9-8552-a39aa055cc8f"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tanggal ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Transparent" x="254" y="10" width="89" height="20" forecolor="#FFFFFF" backcolor="#4266AE" uuid="37da107c-e4ea-4c78-b689-3b566f42ca49"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Pemberi Utang]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Transparent" x="438" y="10" width="98" height="20" forecolor="#FFFFFF" backcolor="#4266AE" uuid="bd4c7ce9-53b7-4392-b3aa-2d82c4163d37"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tenggat Waktu]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Transparent" x="343" y="10" width="95" height="20" forecolor="#FFFFFF" backcolor="#4266AE" uuid="2b94ed66-0c14-44d5-8232-c9de949b8dca"/>
+				<box>
+					<pen lineWidth="0.5"/>
+					<topPen lineWidth="0.5"/>
+					<leftPen lineWidth="0.5"/>
+					<bottomPen lineWidth="0.5"/>
+					<rightPen lineWidth="0.5"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jumlah Utang]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="19" y="0" width="50" height="20" uuid="ad0c5a80-2fbb-4812-8ffd-323fe4b5d826"/>
+				<box>
+					<pen lineWidth="0.25"/>
+					<topPen lineWidth="0.25"/>
+					<leftPen lineWidth="0.25"/>
+					<bottomPen lineWidth="0.25"/>
+					<rightPen lineWidth="0.25"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id_utang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="69" y="0" width="96" height="20" uuid="e47ed059-11cb-4af7-a1cb-4ae0f11d2cb9"/>
+				<box>
+					<pen lineWidth="0.25"/>
+					<topPen lineWidth="0.25"/>
+					<leftPen lineWidth="0.25"/>
+					<bottomPen lineWidth="0.25"/>
+					<rightPen lineWidth="0.25"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10"/>
+					<paragraph firstLineIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nama_peminjam}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="165" y="0" width="89" height="20" uuid="dfde6a1c-1f95-4b0b-8a8f-bebe259e082e"/>
+				<box>
+					<pen lineWidth="0.25"/>
+					<topPen lineWidth="0.25"/>
+					<leftPen lineWidth="0.25"/>
+					<bottomPen lineWidth="0.25"/>
+					<rightPen lineWidth="0.25"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new SimpleDateFormat("d MMMM yyyy", new Locale("id", "ID")).format($F{tanggal_utang})]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="254" y="0" width="89" height="20" uuid="abc51e6e-ae1c-4eb7-90e0-d525dc541f86"/>
+				<box>
+					<pen lineWidth="0.25"/>
+					<topPen lineWidth="0.25"/>
+					<leftPen lineWidth="0.25"/>
+					<bottomPen lineWidth="0.25"/>
+					<rightPen lineWidth="0.25"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pemberi_utang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="438" y="0" width="98" height="20" uuid="78c57247-2510-4d55-af90-c54681f36a64"/>
+				<box>
+					<pen lineWidth="0.25"/>
+					<topPen lineWidth="0.25"/>
+					<leftPen lineWidth="0.25"/>
+					<bottomPen lineWidth="0.25"/>
+					<rightPen lineWidth="0.25"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new SimpleDateFormat("d MMMM yyyy", new Locale("id", "ID")).format($F{tenggat_waktu})]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="343" y="0" width="95" height="20" uuid="e2a20a48-c2af-453c-88ff-4c85e579877a"/>
+				<box>
+					<pen lineWidth="0.25"/>
+					<topPen lineWidth="0.25"/>
+					<leftPen lineWidth="0.25"/>
+					<bottomPen lineWidth="0.25"/>
+					<rightPen lineWidth="0.25"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Rp."+$F{jumlah_utang}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="10" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="5" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="149" splitType="Stretch">
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="400" y="26" width="136" height="20" uuid="7ec84c1d-1634-4bfa-b538-551c1aeb40d6"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new SimpleDateFormat("d MMMM yyyy", new Locale("id", "ID")).format(new Date())]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="357" y="26" width="43" height="20" uuid="75e88d4f-eb1f-4cf6-bcec-2fdc182ebc62"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="12"/>
+				</textElement>
+				<text><![CDATA[Bekasi,]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="357" y="103" width="179" height="20" uuid="ecc338bc-ea20-4fa1-b9d3-d5fa2e978eef"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="12"/>
+				</textElement>
+				<text><![CDATA[Manager Keuangan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="357" y="46" width="179" height="20" uuid="2d59757d-4d01-4b38-bc88-60c67ea29e41"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Century Schoolbook" size="12"/>
+				</textElement>
+				<text><![CDATA[Mengetahui,]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>
