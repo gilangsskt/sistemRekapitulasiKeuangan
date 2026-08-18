@@ -52,26 +52,25 @@ public class FormAdmin extends javax.swing.JPanel {
     }
     
     protected void datatabel(){
-        Object[] Baris ={"ID Pendapatan", "Nama Admin", "Tanggal" ,"Sumber", "Jumlah"};
+        Object[] Baris ={"ID Admin", "Nama Admin", "Username" ,"Password"};
         tabmode = new DefaultTableModel(null, Baris);
         tabel.setModel(tabmode);
-        String sql = "select * from pendapatan";
+        String sql = "select * from tb_admin";
         try{
             java.sql.Statement stat = conn.createStatement();
             ResultSet hasil = stat.executeQuery(sql);
             while(hasil.next()){
-                int a = hasil.getInt("id_pendapatan");
+                int a = hasil.getInt("id");
                 String b = hasil.getNString("nama_admin");
-                Date c = hasil.getDate("tanggal");
-                String d = hasil.getNString("sumber_pendapatan");
-                BigDecimal e = hasil.getBigDecimal("jumlah_pendapatan");
+                String c = hasil.getNString("username");
+                String d = hasil.getNString("password");
+                
 
                 
                 String idPendapatan = Integer.toString(a);
-                String tanggalPendapatan = c.toString();
-                String jumlahPendapatan = e.stripTrailingZeros().toPlainString();
                 
-                String[] data = {idPendapatan, b, tanggalPendapatan, d, jumlahPendapatan};
+                
+                String[] data = {idPendapatan, b, c, d};
             tabmode.addRow(data);
             }
         
@@ -82,9 +81,8 @@ public class FormAdmin extends javax.swing.JPanel {
     }
     protected void kosong(){
         tnama.setText("");
-        ttanggal.setText("");
-        tsumber.setText("");
-        tjumlah.setText("");
+        tUsername.setText("");
+        tPassword.setText("");
     }
 
     /**
@@ -96,7 +94,6 @@ public class FormAdmin extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        date = new com.penvis.datechooser.DateChooser();
         tid = new com.penvis.swing.MyTextField();
         jScrollPane1 = new javax.swing.JScrollPane();
         jLabel1 = new javax.swing.JLabel();
@@ -104,23 +101,16 @@ public class FormAdmin extends javax.swing.JPanel {
         panelcostum1 = new com.penvis.swing.panelcostum();
         jLabel2 = new javax.swing.JLabel();
         tnama = new com.penvis.swing.MyTextField();
-        ttanggal = new com.penvis.swing.MyTextField();
+        tUsername = new com.penvis.swing.MyTextField();
         jLabel3 = new javax.swing.JLabel();
-        tsumber = new com.penvis.swing.MyTextField();
+        tPassword = new com.penvis.swing.MyTextField();
         jLabel4 = new javax.swing.JLabel();
-        jLabel5 = new javax.swing.JLabel();
-        tjumlah = new com.penvis.swing.MyTextField();
         costumButton1 = new com.penvis.component.CostumButton();
         costumButton2 = new com.penvis.component.CostumButton();
         jScrollPane3 = new javax.swing.JScrollPane();
         tabel = new javax.swing.JTable();
         ubah = new com.penvis.component.CostumButton();
         btHapus = new com.penvis.component.CostumButton();
-
-        date.setForeground(new java.awt.Color(57, 88, 134));
-        date.setToolTipText("");
-        date.setDateFormat("yyyy-MM-dd");
-        date.setTextRefernce(ttanggal);
 
         tid.setBackground(new java.awt.Color(247, 247, 247));
         tid.setHint("Admin A");
@@ -151,38 +141,25 @@ public class FormAdmin extends javax.swing.JPanel {
             }
         });
 
-        ttanggal.setBackground(new java.awt.Color(247, 247, 247));
-        ttanggal.setHint("Pilih Tanggal");
-        ttanggal.addActionListener(new java.awt.event.ActionListener() {
+        tUsername.setBackground(new java.awt.Color(247, 247, 247));
+        tUsername.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                ttanggalActionPerformed(evt);
+                tUsernameActionPerformed(evt);
             }
         });
 
         jLabel3.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
-        jLabel3.setText("Tanggal");
+        jLabel3.setText("Username");
 
-        tsumber.setBackground(new java.awt.Color(247, 247, 247));
-        tsumber.setHint("0");
-        tsumber.addActionListener(new java.awt.event.ActionListener() {
+        tPassword.setBackground(new java.awt.Color(247, 247, 247));
+        tPassword.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                tsumberActionPerformed(evt);
+                tPasswordActionPerformed(evt);
             }
         });
 
         jLabel4.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
-        jLabel4.setText("Sumber Pendapatan");
-
-        jLabel5.setFont(new java.awt.Font("SansSerif", 1, 14)); // NOI18N
-        jLabel5.setText("Jumlah Pendapatan");
-
-        tjumlah.setBackground(new java.awt.Color(247, 247, 247));
-        tjumlah.setHint("0");
-        tjumlah.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                tjumlahActionPerformed(evt);
-            }
-        });
+        jLabel4.setText("Password");
 
         costumButton1.setBackground(new java.awt.Color(57, 88, 134));
         costumButton1.setForeground(new java.awt.Color(255, 255, 255));
@@ -205,13 +182,13 @@ public class FormAdmin extends javax.swing.JPanel {
 
         tabel.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {null, null, null, null, null},
-                {null, null, null, null, null},
-                {null, null, null, null, null},
-                {null, null, null, null, null}
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null}
             },
             new String [] {
-                "ID Pendapatan", "Nama Admin", "Tanggal", "Sumber", "Jumlah"
+                "ID Admin", "Nama Admin", "Username", "Password"
             }
         ));
         tabel.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -250,7 +227,6 @@ public class FormAdmin extends javax.swing.JPanel {
             .addGroup(panelcostum1Layout.createSequentialGroup()
                 .addGap(28, 28, 28)
                 .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 188, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addGroup(panelcostum1Layout.createSequentialGroup()
                         .addComponent(costumButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -263,10 +239,9 @@ public class FormAdmin extends javax.swing.JPanel {
                     .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 188, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 188, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 188, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(tsumber, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(ttanggal, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(tnama, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(tjumlah, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addComponent(tPassword, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(tUsername, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(tnama, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                 .addGap(18, 18, 18)
                 .addComponent(jScrollPane3, javax.swing.GroupLayout.DEFAULT_SIZE, 479, Short.MAX_VALUE)
                 .addContainerGap())
@@ -283,27 +258,23 @@ public class FormAdmin extends javax.swing.JPanel {
                     .addGroup(panelcostum1Layout.createSequentialGroup()
                         .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(0, 0, 0)
-                        .addComponent(ttanggal, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(tUsername, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(0, 0, 0)
-                        .addComponent(tsumber, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(0, 0, 0)
-                        .addComponent(tjumlah, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(27, 27, 27)
+                        .addComponent(tPassword, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addGroup(panelcostum1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(costumButton1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(costumButton2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(btHapus, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(ubah, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 298, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap(44, Short.MAX_VALUE))
         );
 
-        ttanggal.getAccessibleContext().setAccessibleName("");
-        ttanggal.getAccessibleContext().setAccessibleDescription("");
+        tUsername.getAccessibleContext().setAccessibleName("");
+        tUsername.getAccessibleContext().setAccessibleDescription("");
 
         jScrollPane2.setViewportView(panelcostum1);
 
@@ -335,27 +306,23 @@ public class FormAdmin extends javax.swing.JPanel {
         // TODO add your handling code here:
     }//GEN-LAST:event_tnamaActionPerformed
 
-    private void ttanggalActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ttanggalActionPerformed
+    private void tUsernameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tUsernameActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_ttanggalActionPerformed
+    }//GEN-LAST:event_tUsernameActionPerformed
 
-    private void tsumberActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tsumberActionPerformed
+    private void tPasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tPasswordActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_tsumberActionPerformed
-
-    private void tjumlahActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tjumlahActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_tjumlahActionPerformed
+    }//GEN-LAST:event_tPasswordActionPerformed
 
     private void costumButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton1ActionPerformed
         // TODO add your handling code here:String sql = "insert into pendapatan values (?,?,?,?)";
-        String sql = "insert into pendapatan(nama_admin, tanggal, sumber_pendapatan, jumlah_pendapatan) values (?,?,?,?)";
+        String sql = "insert into tb_admin(username, password, nama_admin) values (?,?,?)";
         try {
             PreparedStatement stat = conn.prepareStatement(sql);
-            stat.setString(1, tnama.getText());
-            stat.setString(2, ttanggal.getText());
-            stat.setString(3, tsumber.getText());
-            stat.setString(4, tjumlah.getText());
+            
+            stat.setString(1, tUsername.getText());
+            stat.setString(2, tPassword.getText());
+            stat.setString(3, tnama.getText());
             stat.executeUpdate();
             JOptionPane.showMessageDialog(null, "Data berhasil disimpan");
             kosong();
@@ -371,15 +338,15 @@ public class FormAdmin extends javax.swing.JPanel {
         // TODO add your handling code here:
         try{
             
-            String sql = "update pendapatan set nama_admin=?, tanggal=?, "
-                    + "sumber_pendapatan=?, jumlah_pendapatan=? where id_pendapatan=?";
+            String sql = "update tb_admin set username=?, "
+                    + "password=?, nama_admin=? where id=?";
             PreparedStatement stat = conn.prepareStatement(sql);
             
-            stat.setString(1, tnama.getText());
-            stat.setString(2, ttanggal.getText());
-            stat.setString(3, tsumber.getText());
-            stat.setString(4, tjumlah.getText());
-            stat.setString(5, tid.getText());
+            
+            stat.setString(1, tUsername.getText());
+            stat.setString(2, tPassword.getText());
+            stat.setString(3, tnama.getText());
+            stat.setString(4, tid.getText());
             
             
             stat.executeUpdate();
@@ -397,7 +364,7 @@ public class FormAdmin extends javax.swing.JPanel {
         // TODO add your handling code here:
         int ok = JOptionPane.showConfirmDialog(null,"hapus", "Konfirmasi Dialog", JOptionPane.YES_NO_CANCEL_OPTION);
         if (ok == 0){
-            String sql = "delete from pendapatan where id_pendapatan='"+tid.getText()+"'";
+            String sql = "delete from tb_admin where id='"+tid.getText()+"'";
             try{
                 PreparedStatement stat = conn.prepareStatement(sql);
                 stat.executeUpdate();
@@ -424,13 +391,11 @@ public class FormAdmin extends javax.swing.JPanel {
         String b = tabmode.getValueAt(bar, 1).toString();
         String c = tabmode.getValueAt(bar, 2).toString();
         String d = tabmode.getValueAt(bar, 3).toString();
-        String e = tabmode.getValueAt(bar, 4).toString();
         
         tid.setText(a);
         tnama.setText(b);
-        ttanggal.setText(c);
-        tsumber.setText(d);
-        tjumlah.setText(e);
+        tUsername.setText(c);
+        tPassword.setText(d);
     }//GEN-LAST:event_tabelMouseClicked
 
     private void costumButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_costumButton2ActionPerformed
@@ -447,22 +412,19 @@ public class FormAdmin extends javax.swing.JPanel {
     private com.penvis.component.CostumButton btHapus;
     private com.penvis.component.CostumButton costumButton1;
     private com.penvis.component.CostumButton costumButton2;
-    private com.penvis.datechooser.DateChooser date;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
     private com.penvis.swing.panelcostum panelcostum1;
+    private com.penvis.swing.MyTextField tPassword;
+    private com.penvis.swing.MyTextField tUsername;
     private javax.swing.JTable tabel;
     private com.penvis.swing.MyTextField tid;
-    private com.penvis.swing.MyTextField tjumlah;
     private com.penvis.swing.MyTextField tnama;
-    private com.penvis.swing.MyTextField tsumber;
-    private com.penvis.swing.MyTextField ttanggal;
     private com.penvis.component.CostumButton ubah;
     // End of variables declaration//GEN-END:variables
 }

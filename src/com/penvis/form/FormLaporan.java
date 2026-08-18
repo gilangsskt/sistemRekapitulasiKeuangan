@@ -392,33 +392,27 @@ public class FormLaporan extends javax.swing.JPanel {
     private void bt_kasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_kasActionPerformed
         // TODO add your handling code here:
          
-            try {
-                String namaFile = "src/com/penvis/laporan/DataKas.jasper";
-                HashMap parameter = new HashMap();
-                File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
-                JasperViewer.viewReport(jasperPrint, false);
-                JasperViewer.setDefaultLookAndFeelDecorated(true);
-            }catch (Exception e) {
-                JOptionPane.showMessageDialog(null, e.getMessage());
-            }
+        try {
+        File namafile = new File("src/com/penvis/laporan/DataKas.jasper");
+        JasperPrint jp = JasperFillManager.fillReport(namafile.getPath(), null, conn);
+        JasperViewer.viewReport(jp, false);
+        } catch (Exception e) {
+            JOptionPane.showMessageDialog(null, e.getMessage());
+        }
         
     }//GEN-LAST:event_bt_kasActionPerformed
 
     private void bt_lappendapatanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_bt_lappendapatanActionPerformed
         // TODO add your handling code here:
-            try{
-                String namaFile = "src/com/penvis/laporan/DataPendapatan.jasper";
-                HashMap parameter = new HashMap();
-                File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
-                JasperViewer.viewReport(jasperPrint, false);
-                JasperViewer.setDefaultLookAndFeelDecorated(true);
-            } catch (Exception e) {
-                JOptionPane.showMessageDialog(null, e.getMessage());
-            }
+          try {
+        File namafile = new File("src/com/penvis/laporan/DataPendapatan.jasper");
+        HashMap parameter = new HashMap();
+        JasperPrint jp = JasperFillManager.fillReport(namafile.getPath(), parameter, conn);
+        JasperViewer.viewReport(jp, false);
+        JasperViewer.setDefaultLookAndFeelDecorated(true);
+        } catch (Exception e) {
+            JOptionPane.showMessageDialog(null, e.getMessage());
+        }
             
     }//GEN-LAST:event_bt_lappendapatanActionPerformed
 
@@ -428,8 +422,7 @@ public class FormLaporan extends javax.swing.JPanel {
                 String namaFile = "src/com/penvis/laporan/DataPengeluaran.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
+                JasperPrint jasperPrint = JasperFillManager.fillReport(namaFile, parameter, conn);
                 JasperViewer.viewReport(jasperPrint, false);
                 JasperViewer.setDefaultLookAndFeelDecorated(true);
             } catch (Exception e) {
@@ -443,8 +436,7 @@ public class FormLaporan extends javax.swing.JPanel {
                 String namaFile = "src/com/penvis/laporan/DataUtang.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
+                JasperPrint jasperPrint = JasperFillManager.fillReport(namaFile, parameter, conn);
                 JasperViewer.viewReport(jasperPrint, false);
                 JasperViewer.setDefaultLookAndFeelDecorated(true);
             } catch (Exception e) {
@@ -458,8 +450,7 @@ public class FormLaporan extends javax.swing.JPanel {
                 String namaFile = "src/com/penvis/laporan/DataPiutang.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
+                JasperPrint jasperPrint = JasperFillManager.fillReport(namaFile, parameter, conn);
                 JasperViewer.viewReport(jasperPrint, false);
                 JasperViewer.setDefaultLookAndFeelDecorated(true);
             } catch (Exception e) {
@@ -473,8 +464,8 @@ public class FormLaporan extends javax.swing.JPanel {
                 String namaFile = "src/com/penvis/laporan/DataPeminjam.jasper";
                 HashMap parameter = new HashMap();
                 File report_file = new File(namaFile);
-                JasperReport jasperReport = (JasperReport) JRLoader.loadObject(report_file.getPath());
-                JasperPrint jasperPrint = JasperFillManager.fillReport(jasperReport, parameter, conn);
+                
+                JasperPrint jasperPrint = JasperFillManager.fillReport(namaFile, parameter, conn);
                 JasperViewer.viewReport(jasperPrint, false);
                 JasperViewer.setDefaultLookAndFeelDecorated(true);
             } catch (Exception e) {

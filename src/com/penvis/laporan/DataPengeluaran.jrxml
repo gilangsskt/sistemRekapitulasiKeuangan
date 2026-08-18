@@ -2,7 +2,7 @@
 <jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="14c6d9e8-4d92-4061-a682-653e7e5f70e9">
 	<property name="ireport.zoom" value="1.6500000000000006"/>
 	<property name="ireport.x" value="0"/>
-	<property name="ireport.y" value="0"/>
+	<property name="ireport.y" value="144"/>
 	<queryString>
 		<![CDATA[SELECT * FROM pengeluaran]]>
 	</queryString>
@@ -27,14 +27,14 @@
 	<title>
 		<band height="109" splitType="Stretch">
 			<line>
-				<reportElement x="27" y="103" width="509" height="1" uuid="776988b1-070e-4f77-9500-b21360cc1e84"/>
+				<reportElement uuid="776988b1-070e-4f77-9500-b21360cc1e84" x="27" y="103" width="509" height="1"/>
 			</line>
 			<image hAlign="Center" vAlign="Middle">
-				<reportElement x="19" y="17" width="195" height="76" uuid="db4ace73-51c3-4d8a-b2b0-7d372cca85e5"/>
+				<reportElement uuid="db4ace73-51c3-4d8a-b2b0-7d372cca85e5" x="19" y="17" width="195" height="76"/>
 				<imageExpression><![CDATA["C:\\Dev\\ProjekKelompokPenvis\\src\\com\\penvis\\icon\\Logo_Medium.png"]]></imageExpression>
 			</image>
 			<image hAlign="Right" vAlign="Middle">
-				<reportElement x="218" y="17" width="318" height="76" uuid="e4e850a3-d5b2-4024-998e-f762665657b4"/>
+				<reportElement uuid="e4e850a3-d5b2-4024-998e-f762665657b4" x="218" y="17" width="318" height="76"/>
 				<imageExpression><![CDATA["C:\\Dev\\ProjekKelompokPenvis\\src\\com\\penvis\\icon\\Alamat-Mega.png"]]></imageExpression>
 			</image>
 		</band>
@@ -42,7 +42,7 @@
 	<pageHeader>
 		<band height="44" splitType="Stretch">
 			<staticText>
-				<reportElement x="0" y="0" width="555" height="44" uuid="0f903b41-1cc6-4864-b033-97723ad16356"/>
+				<reportElement uuid="0f903b41-1cc6-4864-b033-97723ad16356" x="0" y="0" width="555" height="44"/>
 				<textElement textAlignment="Center" verticalAlignment="Middle">
 					<font fontName="Century Schoolbook" size="20" isBold="true" isUnderline="true"/>
 				</textElement>
@@ -53,10 +53,10 @@
 	<columnHeader>
 		<band height="30" splitType="Stretch">
 			<rectangle>
-				<reportElement x="49" y="10" width="468" height="20" backcolor="#999999" uuid="51ce5a75-90e1-4ff5-9da0-3ced26ccec5c"/>
+				<reportElement uuid="51ce5a75-90e1-4ff5-9da0-3ced26ccec5c" x="19" y="10" width="517" height="20" backcolor="#999999"/>
 			</rectangle>
 			<staticText>
-				<reportElement mode="Transparent" x="49" y="10" width="50" height="20" forecolor="#FFFFFF" uuid="4369347a-0797-4b0b-a435-31d524c1f0a1"/>
+				<reportElement uuid="4369347a-0797-4b0b-a435-31d524c1f0a1" mode="Transparent" x="19" y="10" width="50" height="20" forecolor="#FFFFFF"/>
 				<box>
 					<pen lineWidth="0.5"/>
 					<topPen lineWidth="0.5"/>
@@ -70,7 +70,7 @@
 				<text><![CDATA[ID Karyawan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Transparent" x="99" y="10" width="96" height="20" forecolor="#FFFFFF" uuid="f5354858-f80c-42a5-a53f-2ec76186ad60"/>
+				<reportElement uuid="f5354858-f80c-42a5-a53f-2ec76186ad60" mode="Transparent" x="69" y="10" width="96" height="20" forecolor="#FFFFFF"/>
 				<box>
 					<pen lineWidth="0.5"/>
 					<topPen lineWidth="0.5"/>
@@ -84,7 +84,7 @@
 				<text><![CDATA[Nama Admin]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Transparent" x="195" y="10" width="64" height="20" forecolor="#FFFFFF" uuid="1907b5a2-101e-40a9-8552-a39aa055cc8f"/>
+				<reportElement uuid="1907b5a2-101e-40a9-8552-a39aa055cc8f" mode="Transparent" x="165" y="10" width="113" height="20" forecolor="#FFFFFF"/>
 				<box>
 					<pen lineWidth="0.5"/>
 					<topPen lineWidth="0.5"/>
@@ -98,7 +98,7 @@
 				<text><![CDATA[Tanggal]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Transparent" x="259" y="10" width="141" height="20" forecolor="#FFFFFF" uuid="37da107c-e4ea-4c78-b689-3b566f42ca49"/>
+				<reportElement uuid="37da107c-e4ea-4c78-b689-3b566f42ca49" mode="Transparent" x="278" y="10" width="141" height="20" forecolor="#FFFFFF"/>
 				<box>
 					<pen lineWidth="0.5"/>
 					<topPen lineWidth="0.5"/>
@@ -112,7 +112,7 @@
 				<text><![CDATA[Kategori Pengeluaran]]></text>
 			</staticText>
 			<staticText>
-				<reportElement mode="Transparent" x="400" y="10" width="117" height="20" forecolor="#FFFFFF" uuid="bd4c7ce9-53b7-4392-b3aa-2d82c4163d37"/>
+				<reportElement uuid="bd4c7ce9-53b7-4392-b3aa-2d82c4163d37" mode="Transparent" x="419" y="10" width="117" height="20" forecolor="#FFFFFF"/>
 				<box>
 					<pen lineWidth="0.5"/>
 					<topPen lineWidth="0.5"/>
@@ -130,7 +130,7 @@
 	<detail>
 		<band height="20" splitType="Stretch">
 			<textField>
-				<reportElement x="49" y="0" width="50" height="20" uuid="ad0c5a80-2fbb-4812-8ffd-323fe4b5d826"/>
+				<reportElement uuid="ad0c5a80-2fbb-4812-8ffd-323fe4b5d826" x="19" y="0" width="50" height="20"/>
 				<box>
 					<pen lineWidth="0.25"/>
 					<topPen lineWidth="0.25"/>
@@ -144,7 +144,7 @@
 				<textFieldExpression><![CDATA[$F{id_pengeluaran}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="99" y="0" width="96" height="20" uuid="e47ed059-11cb-4af7-a1cb-4ae0f11d2cb9"/>
+				<reportElement uuid="e47ed059-11cb-4af7-a1cb-4ae0f11d2cb9" x="69" y="0" width="96" height="20"/>
 				<box>
 					<pen lineWidth="0.25"/>
 					<topPen lineWidth="0.25"/>
@@ -159,7 +159,7 @@
 				<textFieldExpression><![CDATA[$F{nama_admin}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="195" y="0" width="64" height="20" uuid="dfde6a1c-1f95-4b0b-8a8f-bebe259e082e"/>
+				<reportElement uuid="dfde6a1c-1f95-4b0b-8a8f-bebe259e082e" x="165" y="0" width="113" height="20"/>
 				<box>
 					<pen lineWidth="0.25"/>
 					<topPen lineWidth="0.25"/>
@@ -173,7 +173,7 @@
 				<textFieldExpression><![CDATA[new SimpleDateFormat("d MMMM yyyy", new Locale("id", "ID")).format($F{tanggal_pengeluaran})]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="259" y="0" width="141" height="20" uuid="abc51e6e-ae1c-4eb7-90e0-d525dc541f86"/>
+				<reportElement uuid="abc51e6e-ae1c-4eb7-90e0-d525dc541f86" x="278" y="0" width="141" height="20"/>
 				<box>
 					<pen lineWidth="0.25"/>
 					<topPen lineWidth="0.25"/>
@@ -187,7 +187,7 @@
 				<textFieldExpression><![CDATA[$F{kategori_pengeluaran}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="400" y="0" width="117" height="20" uuid="78c57247-2510-4d55-af90-c54681f36a64"/>
+				<reportElement uuid="78c57247-2510-4d55-af90-c54681f36a64" x="419" y="0" width="117" height="20"/>
 				<box>
 					<pen lineWidth="0.25"/>
 					<topPen lineWidth="0.25"/>
@@ -211,28 +211,28 @@
 	<summary>
 		<band height="149" splitType="Stretch">
 			<textField pattern="EEEEE dd MMMMM yyyy">
-				<reportElement x="400" y="26" width="136" height="20" uuid="7ec84c1d-1634-4bfa-b538-551c1aeb40d6"/>
+				<reportElement uuid="7ec84c1d-1634-4bfa-b538-551c1aeb40d6" x="400" y="26" width="136" height="20"/>
 				<textElement verticalAlignment="Middle">
 					<font fontName="Century Schoolbook" size="12"/>
 				</textElement>
 				<textFieldExpression><![CDATA[new SimpleDateFormat("d MMMM yyyy", new Locale("id", "ID")).format(new Date())]]></textFieldExpression>
 			</textField>
 			<staticText>
-				<reportElement x="357" y="26" width="43" height="20" uuid="75e88d4f-eb1f-4cf6-bcec-2fdc182ebc62"/>
+				<reportElement uuid="75e88d4f-eb1f-4cf6-bcec-2fdc182ebc62" x="357" y="26" width="43" height="20"/>
 				<textElement verticalAlignment="Middle">
 					<font fontName="Century Schoolbook" size="12"/>
 				</textElement>
 				<text><![CDATA[Bekasi,]]></text>
 			</staticText>
 			<staticText>
-				<reportElement x="357" y="103" width="179" height="20" uuid="ecc338bc-ea20-4fa1-b9d3-d5fa2e978eef"/>
+				<reportElement uuid="ecc338bc-ea20-4fa1-b9d3-d5fa2e978eef" x="357" y="103" width="179" height="20"/>
 				<textElement textAlignment="Left" verticalAlignment="Middle">
 					<font fontName="Century Schoolbook" size="12"/>
 				</textElement>
 				<text><![CDATA[Manager Keuangan]]></text>
 			</staticText>
 			<staticText>
-				<reportElement x="357" y="46" width="179" height="20" uuid="2d59757d-4d01-4b38-bc88-60c67ea29e41"/>
+				<reportElement uuid="2d59757d-4d01-4b38-bc88-60c67ea29e41" x="357" y="46" width="179" height="20"/>
 				<textElement textAlignment="Left" verticalAlignment="Middle">
 					<font fontName="Century Schoolbook" size="12"/>
 				</textElement>

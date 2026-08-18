@@ -6,8 +6,6 @@
 package com.penvis.form;
 
 import com.penvis.swing.TableHeader;
-import static com.sun.org.apache.xalan.internal.lib.ExsltDatetime.date;
-import static com.sun.org.apache.xalan.internal.lib.ExsltDatetime.date;
 import java.awt.Color;
 import java.awt.Component;
 import java.math.BigDecimal;
